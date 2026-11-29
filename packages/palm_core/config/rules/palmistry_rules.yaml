@@ -1,0 +1,67 @@
+# Declarative Chinese palmistry rule base grounded in normalized geometric features.
+# Every matched rule carries transparent geometric evidence.
+
+dimensions:
+  heart_line:
+    title: "情感与人际模式"
+    missing_summary: "当前画面中感情线较浅或局部被遮挡，建议光线均匀后重拍。"
+    rules:
+      length:
+        long_threshold: 0.92
+        short_threshold: 0.62
+        long_text: "感情线修长舒展，情感表达较为投入且重视长期承诺，在关系中倾向倾注心力。"
+        medium_text: "感情线长度适中，感性与理性相对平衡，处理亲密关系时注重沟通与边界感。"
+        short_text: "感情线偏精炼紧凑，表达感情偏含蓄务实，更看重行动与实际陪伴而非浮华形式。"
+      curvature:
+        curved_threshold: 1.09
+        curved_text: "线条呈柔和弧度上扬，共情能力与感性体察较强，善于感知他人情绪。"
+        straight_text: "线条走向偏平直利落，面对情感议题时较为冷静克制，不易被一时情绪左右。"
+      end_zones:
+        under_index: "末端延伸至食指下方区域，理想主义与专一倾向较明显，对伴侣有较高精神期待。"
+        between_index_middle: "末端落于食指与中指之间，在热情付出与稳重理性间往往能取得较好平衡。"
+        under_middle: "末端止于中指下方，情感态度偏务实独立，重视自我空间与现实契合度。"
+        under_ring_or_short: "末端相对靠右，情感节奏慢热谨慎，习惯先观察确认后再逐步敞开心扉。"
+
+  head_line:
+    title: "思维方式与决策风格"
+    missing_summary: "当前画面中智慧线较浅或与邻近纹路重叠较强，建议微调光照角度复测。"
+    rules:
+      length:
+        long_threshold: 0.95
+        short_threshold: 0.62
+        long_text: "智慧线延展充分，思考纵深与信息整合能力突出，面对复杂问题习惯做系统推演。"
+        medium_text: "智慧线长度均衡，兼顾分析思考与落地执行，日常决策节奏较为稳健。"
+        short_text: "智慧线精悍直接，偏好抓重点与快速拍板，注重效率与实操结果。"
+      end_zones:
+        horizontal_rational: "线条平直横贯掌心，逻辑条理清晰、偏重客观事实与结构化分析，适合精密规划。"
+        gentle_balanced_slope: "线条微斜向下舒展，兼具理性框架与想象弹性，能在现实约束中找到创意解法。"
+        deep_moon_mount_slope: "线条向掌心右下方明显下倾，直觉力、审美感受与联想发散力较为丰富。"
+      joined_start:
+        joined_text: "智慧线与生命线起点相连，行事偏审慎稳妥，重要决策前常会多方权衡风险。"
+        separate_text: "智慧线与生命线起点分离，思维独立性强、敢于跳出常规尝试，具备较强的自主决断魄力。"
+
+  life_line:
+    title: "精力节奏与生活韧性"
+    missing_summary: "当前画面中生命线对比度偏低，建议掌心自然微曲使纹路更清晰。"
+    rules:
+      length:
+        long_threshold: 0.95
+        short_threshold: 0.65
+        long_text: "生命线弧线延展深长，整体精力续航与生活韧性较佳，适应环境变化的缓冲空间大。"
+        medium_text: "生命线长度适中，日常精力分布平稳，保持规律作息能稳定发挥状态。"
+        short_text: "生命线可见段偏精短，提示更需留意劳逸结合与作息节律管理（注意：生命线长短不代表寿命）。"
+      end_zones:
+        deep_wide_arc: "弧度饱满宽阔地环绕大鱼际，行动力充沛、乐于接触新事物与户外拓展。"
+        deep_narrow_arc: "弧度紧贴拇指丘稳步下行，能量使用偏内敛高效，注重专注深耕与稳定生活秩序。"
+        moderate_reach: "线条延伸至下掌中部，生活节奏讲求循序渐进，注重张弛有度。"
+
+  fate_line:
+    title: "事业脉络与自我驱动"
+    present_text: "掌心可见较清晰的事业线脉络，反映出较强的目标感、阶段规划意识与长期积累意愿。"
+    absent_text: "未检测到显著深邃的独立事业线，通常意味着职业路径更具弹性与自由度，不拘泥于单一轨道。"
+
+quality_modifiers:
+  high_clarity: "纹路清晰深刻（置信度高），该维度特质表现较为鲜明稳定。"
+  low_clarity: "局部纹路相对纤细轻浅，特质往往随阶段环境变化而灵活调整。"
+  has_breaks: "线条中存在细微转折/断续，常对应人生阶段的节奏切换或视角更新。"
+  has_forks: "线条末端或中段伴有分叉纹理，说明在对应维度上兼具多元面向与灵活适应力。"

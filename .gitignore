@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments & caches
+.venv/
+venv/
+.cache/
+
+# Secrets (NEVER commit real API keys)
+.env
+.env.local
+.env.*.local
+
+# Datasets & model artifacts (large binary files)
+/data/
+/artifacts/
+*.pt
+*.pth
+*.onnx
+*.task
+*.db
+*.sqlite3
+
+# Frontend
+apps/web/node_modules/
+apps/web/dist/
+*.tsbuildinfo
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

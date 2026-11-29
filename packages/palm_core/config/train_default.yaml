@@ -1,0 +1,19 @@
+# Default training configuration for ResNet34-UNet on canonical PLSU Palm ROIs
+seed: 42
+img_size: 512
+batch_size: 8
+num_workers: 2
+epochs: 40
+lr: 0.0004
+min_lr: 0.00001
+weight_decay: 0.0001
+warmup_epochs: 3
+patience: 10
+grad_clip: 1.0
+
+loss:
+  bce_weight: 0.25
+  dice_weight: 0.50
+  cldice_weight: 0.25
+  pos_weight: 6.0
+  skel_iters: 5
