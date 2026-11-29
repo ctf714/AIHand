@@ -1,4 +1,4 @@
-import type { AnalysisResponse, HealthResponse, HistoryItem } from './types'
+import type { AnalysisResponse, HealthResponse, HistoryItem, UserProfileInput } from './types'
 
 async function parseError(res: Response): Promise<string> {
   try {
@@ -16,9 +16,17 @@ export async function fetchHealth(): Promise<HealthResponse> {
   return res.json()
 }
 
-export async function analyzePalmImage(file: File): Promise<AnalysisResponse> {
+export async function analyzePalmImage(
+  file: File,
+  profile: UserProfileInput,
+): Promise<AnalysisResponse> {
   const form = new FormData()
   form.append('file', file)
+  if (profile.age !== null && Number.isFinite(profile.age)) {
+    form.append('age', String(profile.age))
+  }
+  form.append('gender', profile.gender)
+
   const res = await fetch('/api/v1/analyze', {
     method: 'POST',
     body: form,

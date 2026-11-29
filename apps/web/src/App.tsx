@@ -11,13 +11,23 @@ import { HistorySidebar } from './components/HistorySidebar'
 import { PalmCanvas } from './components/PalmCanvas'
 import { ReportPanel } from './components/ReportPanel'
 import { UploadPanel } from './components/UploadPanel'
-import type { AnalysisResponse, HealthResponse, HistoryItem, LineKey } from './types'
+import type {
+  AnalysisResponse,
+  HealthResponse,
+  HistoryItem,
+  LineKey,
+  UserProfileInput,
+} from './types'
 
 export function App() {
   const [health, setHealth] = useState<HealthResponse | null>(null)
   const [result, setResult] = useState<AnalysisResponse | null>(null)
   const [history, setHistory] = useState<HistoryItem[]>([])
   const [activeLine, setActiveLine] = useState<LineKey | null>(null)
+  const [profile, setProfile] = useState<UserProfileInput>({
+    age: null,
+    gender: 'unspecified',
+  })
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
@@ -42,7 +52,7 @@ export function App() {
     setIsLoading(true)
     setActiveLine(null)
     try {
-      const res = await analyzePalmImage(file)
+      const res = await analyzePalmImage(file, profile)
       setResult(res)
       await refreshHistory()
     } catch (err) {
@@ -86,11 +96,11 @@ export function App() {
               <div className="flex items-center gap-2">
                 <h1 className="text-base font-bold tracking-tight text-slate-50">AIHand v2</h1>
                 <span className="rounded-full border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-medium text-amber-300">
-                  DeepSeek + CV
+                  典籍向量 + DeepSeek
                 </span>
               </div>
               <p className="text-[11px] text-slate-400">
-                MediaPipe 对齐 · 轻量掌纹分割 · 拓扑主线分类与几何解读
+                MediaPipe 对齐 · 轻量掌纹分割 · 典籍向量映射与流年推演
               </p>
             </div>
           </div>
@@ -144,17 +154,22 @@ export function App() {
               <div className="rounded-2xl border border-slate-800/80 bg-slate-900/50 p-6">
                 <div className="mb-2 inline-flex items-center gap-1.5 text-xs font-medium text-amber-300">
                   <Sparkles className="h-3.5 w-3.5" />
-                  上传一张清晰掌心照，开启智能拓扑分析
+                  上传一张清晰掌心照，开启典籍向量映射与流年推演
                 </div>
                 <h2 className="text-2xl font-bold tracking-tight text-slate-50">
-                  精准提取三大主线，量化每一处纹路细节
+                  细析掌上三才九宫，推演流年关键转折
                 </h2>
                 <p className="mt-2 text-sm text-slate-400">
-                  系统首先定位手掌 21 个解剖关键点并扶正裁剪，通过轻量深度网络分割主掌纹，再由骨架拓扑图结合
-                  DeepSeek 模型识别感情线、智慧线、生命线与事业线，输出可交互高亮图层与有据可查的解读报告。
+                  系统定位 21 处解剖关键点并精准分割主纹，结合 DeepSeek 拓扑识别与 135 条东西方经典相学断语库，
+                  围绕性格短板、情感走势、事业财帛与关键岁数窗口输出雅致直白的深度解读。
                 </p>
               </div>
-              <UploadPanel isLoading={isLoading} onUpload={handleUpload} />
+              <UploadPanel
+                isLoading={isLoading}
+                profile={profile}
+                onProfileChange={setProfile}
+                onUpload={handleUpload}
+              />
             </div>
 
             <div className="lg:col-span-4">
@@ -168,13 +183,18 @@ export function App() {
           </div>
         ) : (
           <div className="grid gap-6 lg:grid-cols-12">
-            <div className="space-y-4 lg:col-span-6">
+            <div className="space-y-4 lg:col-span-5">
               <PalmCanvas
                 result={result}
                 activeLine={activeLine}
                 onSelectLine={setActiveLine}
               />
-              <UploadPanel isLoading={isLoading} onUpload={handleUpload} />
+              <UploadPanel
+                isLoading={isLoading}
+                profile={profile}
+                onProfileChange={setProfile}
+                onUpload={handleUpload}
+              />
               <HistorySidebar
                 items={history}
                 activeId={result.record_id}
@@ -183,7 +203,7 @@ export function App() {
               />
             </div>
 
-            <div className="lg:col-span-6">
+            <div className="lg:col-span-7">
               <ReportPanel
                 result={result}
                 activeLine={activeLine}

@@ -1,0 +1,298 @@
+# 四元素手型、八卦九宫七丘与先天/后天流年典籍断语库 — 27 张断语卡片
+cards:
+  - id: shape_earth_core
+    category: hand_shape
+    title: 土型手（方掌短指）・厚重笃实
+    source: Cheiro《手相语言》 / Benham《科学手相法则》
+    quote: 掌方指健者，守信重实，不尚空谈，百业之基。
+    requires: { hand_element_contains: 土型手 }
+    prototype: { palm_aspect: 1.46, finger_ratio: 0.83 }
+    verdict: 做事脚踏实地、极度反感画大饼和空谈概念，习惯用结果和交付说话，面对长期枯燥任务也能沉住气稳步拿下。
+    prediction: 在工程技术、实业制造、金融风控、运营管理与实体资产领域后劲十足，人到中年往往比机巧善变者走得更稳更厚。
+    blind_spot: 骨子里偏认死理，对突如其来的规则变更适应偏慢，切忌因固守旧法而轻视新趋势。
+
+  - id: shape_fire_core
+    category: hand_shape
+    title: 火型手（长掌短指）・雷厉风行
+    source: Cheiro《手相语言》 / Benham《科学手相法则》
+    quote: 掌修指捷者，气锐行速，好胜敢为，难耐沉闷。
+    requires: { hand_element_contains: 火型手 }
+    prototype: { palm_aspect: 1.64, finger_ratio: 0.84 }
+    verdict: 决断快、热情高、极具开拓和领导欲，天生适合打硬仗、拓新局、做 0 到 1 破冰，最受不了冗长官僚与死水一潭。
+    prediction: 事业进阶呈爆发式跃升，近 1–3 年适合主动争取一线领衔、新业务拓荒或高激励挑战岗，越有舞台越出彩。
+    blind_spot: 急性子与三分钟热度是双刃剑，收尾细节与漫长耐心环节务必搭档沉稳副手补位。
+
+  - id: shape_air_core
+    category: hand_shape
+    title: 风型手（方掌长指）・清思善析
+    source: Cheiro《手相语言》 / Benham《科学手相法则》
+    quote: 掌方指修者，逻辑清明，善辞令而精条理。
+    requires: { hand_element_contains: 风型手 }
+    prototype: { palm_aspect: 1.47, finger_ratio: 0.96 }
+    verdict: 理性敏锐、好奇心旺盛，擅长拆解复杂系统、提炼模型并用清晰语言表达出来，天生具备研究者与沟通者的双重优势。
+    prediction: 在科技研发、策略咨询、教育传播、法律分析与产品架构上回报极高，未来三年靠知识杠杆与信息优势变现最顺。
+    blind_spot: 容易想得太透却迟迟不动手，或是因过度理性显得不够接地气，多下场实战检验假设。
+
+  - id: shape_water_core
+    category: hand_shape
+    title: 水型手（长掌长指）・灵敏深邃
+    source: Cheiro《手相语言》 / Benham《科学手相法则》
+    quote: 掌修指纤者，灵觉敏锐，重美感而通幽微。
+    requires: { hand_element_contains: 水型手 }
+    prototype: { palm_aspect: 1.65, finger_ratio: 0.97 }
+    verdict: 直觉、审美与共情力远超常人，能轻易捕捉空气里微妙的情绪与时代审美的暗流，内心世界极度丰盈。
+    prediction: 在创意设计、文化内容、心理疗愈、品牌美学与高信任顾问领域极具天赋，越是做打动人心的工作越容易功成名就。
+    blind_spot: 情绪边界偏软，极易吸收外界负面磁场，强硬谈判与冷酷竞争环境中容易委屈内耗，务必守好能量边界。
+
+  - id: mount_jupiter_xun_ambition
+    category: hand_shape
+    title: 巽宫木星丘受引・志向与贵人提拔
+    source: 《柳庄相法》 / Cheiro《手相语言》
+    quote: 巽宫主权柄名望，得主纹照拂者，多遇明主贵人。
+    requires: { heart_detected: true, heart_end_zone: under_index }
+    prototype: { heart_len: 1.05, heart_end_x: 0.34 }
+    verdict: 自尊心与上进心极强，内心不甘久居人下，对荣誉感、影响力与专业权威有着明确追求。
+    prediction: 容易获得高位前辈或行业名师的赏识提携，30–40 岁间有明显晋升带队或掌握独立话语权的契机。
+    blind_spot: 自尊心太强时拉不下脸求助或认错，记住真正的权威来自底气而非端架子。
+
+  - id: mount_saturn_li_depth
+    category: hand_shape
+    title: 离宫土星丘受引・沉潜定力
+    source: 《相理衡真》 / Benham《科学手相法则》
+    quote: 离宫土星主沉思与中年定局，静水流深。
+    requires: { heart_detected: true, heart_end_zone: under_middle }
+    prototype: { heart_end_x: 0.48, heart_len: 0.76 }
+    verdict: 性格偏沉稳严肃、独立自省，不喜喧闹浮华，看透人情世故后更信奉实力与时间沉淀。
+    prediction: 适合厚积薄发的硬核专业与长线投资，中年（35–48岁）之后的稳健回报远超早年浮躁风口。
+    blind_spot: 防止过度严肃悲观而错失生活轻盈乐趣，多与阳光爽朗的朋友往来。
+
+  - id: mount_luna_qian_imagination
+    category: hand_shape
+    title: 乾宫月丘受引・远行灵感与跨界缘
+    source: 《柳庄相法》 / Cheiro《手相语言》
+    quote: 乾宫月丘主远行、直觉与异地贵人，动则生机勃发。
+    requires: { head_detected: true, head_end_zone: deep_moon_mount_slope }
+    prototype: { head_slope: 43.0, head_len: 1.10 }
+    verdict: 天马行空的创意力叠加对远方世界的天然向往，留在僵化本地小圈子反而束手束脚，视野越大状态越好。
+    prediction: 未来 1–3 年与异地、海外、线上内容或跨行业合作相关的机会含金量极高，外出游历常能带来意外灵感与转机。
+    blind_spot: 灵感来得猛去得也快，随手记录并挑出最具商业可行性的一条死磕落地。
+
+  - id: mount_venus_gen_vitality
+    category: hand_shape
+    title: 艮宫金星丘丰满・根基情意两旺
+    source: 《柳庄相法》 / Cheiro《手相语言》
+    quote: 艮丘宽厚抱地纹，主根基稳、情意厚、精力充沛。
+    requires: { life_detected: true, life_end_zone: deep_wide_arc }
+    prototype: { life_len: 1.32, life_curve: 1.18 }
+    verdict: 情感温度足、家庭观念与审美感官俱佳，为人热忱有烟火气，在人际交往中自带亲和吸引力。
+    prediction: 房产田宅与长期资产基础偏稳，人生中家庭与亲友支持往往能为你提供坚实的后盾。
+    blind_spot: 重情面时容易过度照顾亲友而牺牲个人边界，帮人量力而行。
+
+  - id: mount_mars_plain_courage
+    category: hand_shape
+    title: 火星平原明堂稳・临难不怯
+    source: Cheiro《手相语言》 / 《神相全编》
+    quote: 中宫明朗，火星有气，临大事而神色不变。
+    requires: { mingtang_state: balanced }
+    prototype: { tian_ren_gap: 0.18, head_clarity: 0.88 }
+    verdict: 面对冲突、突发故障与高难度考核时心理素质稳健，能在高压下迅速梳理优先级并稳住局面。
+    prediction: 越是组织动荡、业务转型的非常时期，你的冷静定力越容易被高层看见并委以重任。
+    blind_spot: 切忌在平顺期放松警惕，用危机时的清醒标准做日常风控。
+
+  - id: hand_left_innate_reading
+    category: hand_shape
+    title: 左手观先天・本命底色与早中年基调
+    source: 《柳庄相法》 / 《相理衡真》
+    quote: 左手察先天禀赋与三十五岁前本命根基。
+    requires: { handedness: Left }
+    prototype: { palm_aspect: 1.55 }
+    verdict: 左手映照的是你的原生性格底色、天赋长板与早年打下的根基框架，代表你在毫无伪装时的本能反应模式。
+    prediction: 若你已近或超过 30 岁，建议同时对照右手观察后天修为是否打破或放大了先天格局——相由心生，后天行动永远能改写走势。
+    blind_spot: 切莫把先天短板当成宿命借口，觉察到盲区正是后天改运的起点。
+
+  - id: hand_right_acquired_reading
+    category: hand_shape
+    title: 右手观后天・当下实运与三十五后造化
+    source: 《柳庄相法》 / 《相理衡真》
+    quote: 右手见后天修为、当下实境与三十五岁后造化。
+    requires: { handedness: Right }
+    prototype: { palm_aspect: 1.55 }
+    verdict: 右手浓缩了你近年来的思维习惯、压力印记与实际行动力，最真实地映照出你当下的运势走向与未来两三年的惯性轨道。
+    prediction: 此掌呈现出的优势与断点最贴近近期现实课题，针对性调整工作策略与情绪节律，往往半年到一年内就能感受到气象一新。
+    blind_spot: 当下顺手的老习惯也可能是下一阶段的瓶颈，定期复盘跳出惯性。
+
+  - id: gender_male_career_rhythm
+    category: hand_shape
+    title: 乾造参断・以格局与担当立世
+    source: 《神相全编》现代转译
+    quote: 男子观掌重三纹清劲与明堂气象，立业先立心。
+    requires: { gender: male }
+    prototype: { head_clarity: 0.85, life_clarity: 0.85 }
+    verdict: 在事业与现实担当上自我要求颇高，渴望凭真本事赢得话语权与体面生活，极少甘于庸碌。
+    prediction: 28–38 岁是建功立业、拉开资产与平台差距的黄金十年，重点在于选对长坡厚雪的主战场并稳住后方情绪。
+    blind_spot: 习惯独自硬扛压力、报喜不报忧，学会与信任之人共享脆弱与压力反而走得更远。
+
+  - id: gender_female_independence
+    category: hand_shape
+    title: 坤造参断・刚柔并济与自主气象
+    source: 《相理衡真》现代转译
+    quote: 女子掌纹清深者，智气朗然，自立自强而福自来。
+    requires: { gender: female }
+    prototype: { head_clarity: 0.85, heart_clarity: 0.85 }
+    verdict: 现代视角下，清晰修长的智慧与感情主纹意味着高度的精神独立与审美主见，既能经营事业价值，亦懂得守护内心秩序。
+    prediction: 未来 1–3 年越是把重心放在专业深耕与财务自主上，生活选择权与良缘质量反而越会同步提升。
+    blind_spot: 切忌在照顾外界期待与坚守自我边界之间过度内耗，先安顿好自己，再温暖他人。
+
+  - id: timing_near_term_20_25
+    category: timing
+    title: 廿岁至廿五・探路蓄锋之窗
+    source: 东西方流年通则
+    quote: 二十至二十五，重择师友、立专长，忌贪安逸。
+    requires: { age_min: 18, age_max: 25 }
+    prototype: { head_len: 0.95 }
+    verdict: 眼下正值人生底盘最易塑形的五年，容错率高，此刻选对一位好导师、一个上升行业，胜过日后十年苦熬。
+    prediction: 近 1–3 年极易面临毕业择业、首次跳槽或城市迁徙的关键节点，优先选择“高成长密度 + 能攒硬作品”的平台。
+    blind_spot: 远离只图安逸却学不到核心本事的温水环境，也别因一时迷茫频繁裸辞。
+
+  - id: timing_near_term_26_30
+    category: timing
+    title: 廿六至而立・脱合破局之窗
+    source: Benham《科学手相法则》 / 传统流年法
+    quote: 廿六至三十，人地脱合，事业初立，情缘渐明。
+    requires: { age_min: 26, age_max: 30 }
+    prototype: { head_len: 1.0, life_len: 1.15 }
+    verdict: 正处在告别学生气与盲目试错、确立个人核心竞争力的关键加速带，每一步选择都开始带有明显的复利效应。
+    prediction: 近 1–3 年是主动争取独立主导权、完成职级跃升或确立长期伴侣关系的高频窗口期，敢担责便能顺势突围。
+    blind_spot: 切忌在二十八九岁因同龄焦虑而病急乱投医，稳准狠聚焦一条主赛道。
+
+  - id: timing_near_term_31_36
+    category: timing
+    title: 三十一至三十六・中指流年大考
+    source: 《神相全编》流年法 / Cheiro《手相语言》
+    quote: 三十五岁当人纹玉柱中枢，成器转轨皆系于此。
+    requires: { age_min: 31, age_max: 36 }
+    prototype: { head_len: 1.0, life_len: 1.20 }
+    verdict: 迎来东西方手相流年共同指向的 35 岁核心枢纽，前半程积累的经验、口碑与短板都会在这个阶段集中显影。
+    prediction: 近 1–3 年极易面临管理跃升、业务分叉、创业独立或彻底告别低效旧模式的转折，做好“从执行者到操盘者”的身份升级。
+    blind_spot: 家庭、经济与精力三线承压，绝不可忽视健康底线与现金流安全垫。
+
+  - id: timing_near_term_37_45
+    category: timing
+    title: 三十七至四十五・厚积收成与守城
+    source: 《相理衡真》流年通则
+    quote: 逾三十五而至不惑，智熟气定，重壁垒而戒冒进。
+    requires: { age_min: 37, age_max: 45 }
+    prototype: { head_clarity: 0.85, life_clarity: 0.85 }
+    verdict: 个人方法论与人脉结构趋于成熟，不再需要用拼命刷存在感，判断准确度与资源调动能力成为最大优势。
+    prediction: 近 1–3 年运势重在放大既有优势、把单点经验变现为系统收益，稳健资产配置与核心团队建设回报最高。
+    blind_spot: 谨防中年职业倦怠或盲目跨界高风险投资把前半程积蓄赔进去。
+
+  - id: timing_near_term_46_55
+    category: timing
+    title: 四十六至五十五・天纹交点与从容转场
+    source: Cheiro《手相语言》流年法
+    quote: 五十当玉柱天纹之交，功名渐稳，心境归厚。
+    requires: { age_min: 46, age_max: 55 }
+    prototype: { heart_clarity: 0.85, life_clarity: 0.84 }
+    verdict: 步入五十岁流年枢纽，外部名利执念逐渐转化为对生活质量、家族传承与精神丰盈的深层追求。
+    prediction: 近 1–3 年适合从台前繁杂事务抽身，转向顾问、决策把关、资本稳健管理或培养接班力量，稳中见贵。
+    blind_spot: 留意血压、睡眠与情绪平和，不必再为无谓琐事动气耗神。
+
+  - id: timing_no_age_full_arc
+    category: timing
+    title: 全程流年大势・三阶递进推演
+    source: 《神相全编》 / Cheiro《手相语言》
+    quote: 观掌不拘一岁，以廿五、三十五、五十为三关递推。
+    requires: { has_age: false }
+    prototype: { life_len: 1.15, head_len: 1.0 }
+    verdict: 未指定当前岁数时，按传统三关流年法（25岁自立关、35岁定型关、50岁厚积关）纵览全盘脉络，可清晰辨识早中晚三程的发力重心。
+    prediction: 若后续补充当前年龄，系统可将已过阶段用于回溯印证、将当下及未来 1–3 年精准锚定到对应纹线段落。
+    blind_spot: 任何流年趋势皆为概率倾向而非死板剧本，提前看清关口正是为了主动借势避坑。
+
+  - id: aspect_long_palm_ambitious
+    category: hand_shape
+    title: 掌形修长・志趣高远与情绪驱动
+    source: Benham《科学手相法则》
+    quote: 掌长者心气高，好理想而重体验。
+    requires: {}
+    prototype: { palm_aspect: 1.68 }
+    verdict: 心气偏高、追求精神满足与价值认同，极度抗拒毫无意义的机械内卷，对热爱之事能爆发出惊人热情。
+    prediction: 未来选择事业与伴侣时，“是否发自内心认同”会直接决定你的上限——选对了事半功倍，选错了浑身别扭。
+    blind_spot: 容易在现实落差面前情绪起伏，用小步量化目标稳住日常节奏。
+
+  - id: aspect_square_palm_grounded
+    category: hand_shape
+    title: 掌形方正・秩序感与规则掌控
+    source: Benham《科学手相法则》
+    quote: 掌方者重章法、守信用，善立长久之业。
+    requires: {}
+    prototype: { palm_aspect: 1.44 }
+    verdict: 天然偏爱清晰规则、可控预期与扎实结构，做事靠谱有交代，是任何组织中最难得的中流砥柱。
+    prediction: 长期深耕带来的信用背书会越滚越大，越到中后程越容易接管核心资产或重要部门。
+    blind_spot: 面对高度模糊的灰区局面时容易烦躁，适当练习在不确定性中边走边调。
+
+  - id: fingers_long_analytical
+    category: hand_shape
+    title: 指长于掌・细部雕琢与鉴赏力
+    source: Cheiro《手相语言》
+    quote: 指修者精于察微，善究理而重品位。
+    requires: {}
+    prototype: { finger_ratio: 0.99 }
+    verdict: 观察入微、极重细节质感与逻辑严密性，别人一眼扫过的漏洞你总能敏锐揪出，审美与专业门槛颇高。
+    prediction: 在精尖技术、品质把控、研究分析、设计审美等领域极易做出不可替代的精品口碑。
+    blind_spot: 容易陷入过度抠细节而延误整体进度，学会区分“核心20%必须极致”与“次要80%够用即可”。
+
+  - id: fingers_short_executive
+    category: hand_shape
+    title: 指健而短・抓大放小与快步推进
+    source: Cheiro《手相语言》
+    quote: 指短捷者重全局、速决断，不泥小节。
+    requires: {}
+    prototype: { finger_ratio: 0.81 }
+    verdict: 天生的全局观与行动派，看大方向极准、拍板爽快，讨厌在琐碎文书和细枝末节上耗时间。
+    prediction: 极适合做业务负责人、项目统筹或快速落地的实干领袖，未来两三年带队拿结果的潜力高于纯单兵钻研。
+    blind_spot: 容易因嫌麻烦跳过细节复核而埋下小漏洞，合同、数字与关键风控务必交给专业流程兜底。
+
+  - id: combo_earth_wide_life_long_head
+    category: hand_shape
+    title: 土掌三纹俱厚・大器稳成格
+    source: 《神相全编》
+    quote: 方掌深纹，根厚智清，虽不骤发，终至丰隆。
+    requires: { hand_element_contains: 土型手, head_detected: true, life_detected: true }
+    prototype: { palm_aspect: 1.47, head_len: 1.08, life_len: 1.32, head_clarity: 0.90 }
+    verdict: 极扎实的实干成器格局——有耐力扛长周期、有脑子算明白账、有底线守住成果，属于最经得起经济周期检验的类型。
+    prediction: 30–42 岁间财富与专业声望稳步爬坡，切忌因羡慕他人的短线风口而放弃自己的复利护城河。
+    blind_spot: 稳重过度时显得不够敢争敢抢，该争取的核心位置与报酬要理直气壮拿在手里。
+
+  - id: combo_water_deep_head_creative_peak
+    category: hand_shape
+    title: 水掌深智・雅艺洞微格
+    source: Cheiro《手相语言》
+    quote: 水掌深明智线，灵秀兼定力，能化才情为实业。
+    requires: { hand_element_contains: 水型手, head_detected: true }
+    prototype: { palm_aspect: 1.65, finger_ratio: 0.96, head_clarity: 0.88 }
+    verdict: 难得的“既有细腻灵感又有执行定力”的格局，不会沦为空想派，而是能把审美、洞察和情绪价值做成真正有影响力的作品。
+    prediction: 未来 1–3 年个人特色鲜明的垂类内容、精品设计或高客单专业服务极易迎来口碑破圈。
+    blind_spot: 别为了迎合大众低质流量而丢掉自己的独特审美格调。
+
+  - id: combo_air_chuan_innovator
+    category: hand_shape
+    title: 风掌配川字・破界思想者
+    source: Benham《科学手相法则》 / 民间掌诀
+    quote: 风掌川纹，识见独步，敢破陈规而立新说。
+    requires: { hand_element_contains: 风型手, is_chuan_palm: true }
+    prototype: { palm_aspect: 1.48, finger_ratio: 0.96, head_life_join: 0.0 }
+    verdict: 认知独立且执行果断，极擅长挑战陈旧行业惯例、用新工具和新范式重构低效业务。
+    prediction: 未来 1–3 年在新技术应用、独立产品或跨界咨询赛道大有可为，切忌把自己锁死在纯执行螺丝钉岗位。
+    blind_spot: 思维领先一步是优势，领先三步容易曲高和寡，学会用通俗语言赢得伙伴支持。
+
+  - id: combo_fire_fate_leader
+    category: hand_shape
+    title: 火掌见玉柱・锐意领军格
+    source: 《麻衣神相》 / Cheiro《手相语言》
+    quote: 火掌玉柱明，胆气与志业并盛，宜领一方之局。
+    requires: { hand_element_contains: 火型手, fate_detected: true }
+    prototype: { palm_aspect: 1.63, fate_detected: 1.0, fate_clarity: 0.85 }
+    verdict: 既有宏大目标主轴，又有说干就干的烈火执行力，极具开拓领军气质，在竞争激烈的商业战场中脱颖而出。
+    prediction: 30–40 岁间事业跃升势头强劲，适合主导独立业务线、创业或核心增长部门，忌安于幕后打杂。
+    blind_spot: 冲得太猛容易忽略团队承受度与情绪温度，学会收放节奏、赏罚分明方能聚将才。

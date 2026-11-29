@@ -1,9 +1,9 @@
 # AIHand v2 · 智能掌纹拓扑分析与手相解读系统
 
 AIHand v2 是一个从零重构的全栈 AI 掌纹分析与手相解读系统，包含：
-- **`packages/palm_core`**：核心计算机视觉算法与解读引擎（MediaPipe 21 关键点规范化对齐 → 轻量 ResNet34-UNet 分割 → 骨架拓扑拆解 → **DeepSeek 多模态主线分类** → 无量纲特征量化 → YAML 规则与 DeepSeek 解读）；
-- **`apps/api`**：基于 FastAPI + Pydantic v2 + SQLite 的异步后端 API 服务；
-- **`apps/web`**：基于 React + TypeScript + Vite + TailwindCSS 的响应式交互式前端，支持 Canvas 图层高亮、关键点开关、原图/ROI 切换与历史记录管理。
+- **`packages/palm_core`**：核心计算机视觉算法与解读引擎（MediaPipe 21 关键点规范化对齐 → 轻量 ResNet34-UNet 分割 → 骨架拓扑拆解 → **DeepSeek 多模态主线分类** → 九宫七丘与流年特征量化 → **135 张中西典籍特征向量映射 + 流年预测解读引擎**）；
+- **`apps/api`**：基于 FastAPI + Pydantic v2 + SQLite 的异步后端 API 服务，支持选填年龄与性别以锚定流年推演与左右手参看口径；
+- **`apps/web`**：基于 React + TypeScript + Vite + TailwindCSS 的响应式交互式前端，支持 Canvas 图层高亮、关键点开关、原图/ROI 切换、流年时间轴预测、优势/短板对照、典籍映射溯源抽屉与历史记录管理。
 
 ---
 
@@ -17,9 +17,9 @@ AIHand v2 是一个从零重构的全栈 AI 掌纹分析与手相解读系统，
   └─▶ Stage 2: 轻量 ResNet34-UNet (ONNX Runtime / PyTorch) 输出主掌纹概率图
   └─▶ Stage 3A: 滞后阈值 + 骨架细化 + 交叉点聚类 + 毛刺修剪 → 提取干净候选线段拓扑图
   └─▶ Stage 3B: DeepSeek (视觉编号叠加图 + 拓扑几何 JSON) 主线分类（感情/智慧/生命/事业线）+ 离线几何兜底
-  └─▶ Stage 4: 按掌宽/掌高无量纲特征量化（长度、曲率、走向分区、清晰度、断续、分叉、共起点）
-  └─▶ Stage 5: 声明式 YAML 规则引擎（每条结论附几何依据）+ DeepSeek 报告润色
-  └─▶ Web Canvas 交互式高亮渲染 + 历史记录持久化
+  └─▶ Stage 4: 按掌宽/掌高无量纲特征量化（九宫七丘落点、前中后三段清晰度走势、天人明堂间距、人地共起点脱合流年、35/50岁经典流年坐标）
+  └─▶ Stage 5: 135 张中西手相典籍结构化断语库（《神相全编》《麻衣神相》《柳庄相法》《相理衡真》《月波洞中记》、Cheiro、Benham）+ 30 维特征向量映射检索（Top-12 精准召回）+ 反巴纳姆流年预测合成（DeepSeek + 离线确定性引擎）
+  └─▶ Web Canvas 交互式高亮渲染 + 流年时间轴/优势盲点/典籍溯源抽屉 + 历史记录持久化
 ```
 
 ---
@@ -33,12 +33,12 @@ AIHand/
 │   └── web/                 # React + TypeScript + Tailwind 前端
 ├── packages/
 │   └── palm_core/           # 核心算法包（训练、推理、拓扑、分类、特征、解读）
-│       ├── config/          # 运行时配置、训练配置、YAML 手相规则库
+│       ├── config/          # 运行时配置、训练配置、canon/ 135 张中西典籍断语库
 │       ├── data/            # PLSU MediaPipe ROI 预处理与同步增强 Dataset
 │       ├── models/          # 轻量 ResNet34-UNet 与 BCE+Dice+clDice 损失
 │       ├── training/        # AMP 训练、测试评测与 ONNX 导出
 │       ├── pipeline/        # aligner / segmenter / topology / classifier / features / analyzer
-│       └── interpreter/     # YAML 规则引擎 + DeepSeek 润色适配器
+│       └── interpreter/     # 30 维特征向量映射检索器 (retriever) + 典籍预测解读引擎 (engine)
 ├── scripts/                 # 端到端验证脚本与一键启动脚本
 ├── tests/                   # palm_core 单元测试
 ├── docs/                    # 架构文档

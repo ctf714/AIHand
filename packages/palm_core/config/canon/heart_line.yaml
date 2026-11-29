@@ -1,0 +1,298 @@
+# 感情线（天纹）典籍断语库 — 27 张断语卡片
+cards:
+  - id: heart_jupiter_deep
+    category: heart_line
+    title: 天纹入巽・重情专一
+    source: 《神相全编·掌纹篇》 / Cheiro《手相语言》
+    quote: 天纹深长而达木星，情笃志高，慕贤不慕庸。
+    requires: { heart_detected: true, heart_end_zone: under_index }
+    prototype: { heart_len: 1.05, heart_curve: 1.12, heart_clarity: 0.88 }
+    verdict: 情感里带有一股理想主义的执拗，择偶标准清晰且注重精神共鸣，一旦认准便极肯投入，不屑于敷衍应付。
+    prediction: 青年期易因标准偏高而宁缺毋滥，真正稳固的深层关系多在心智与事业同步定型后确立，且伴侣往往具备鲜明长处。
+    blind_spot: 容易把高期待变成隐性考核，当对方达不到心里设想的模样时，内心失望积累极快，需学会区分“原则问题”与“习惯差异”。
+
+  - id: heart_jupiter_straight
+    category: heart_line
+    title: 天纹直抵木星・外冷内执
+    source: Cheiro《手相语言》 / Benham《科学手相法则》
+    quote: 纹长而平直入巽者，情深而克己，不轻吐露。
+    requires: { heart_detected: true, heart_end_zone: under_index }
+    prototype: { heart_len: 1.02, heart_curve: 1.03, heart_clarity: 0.85 }
+    verdict: 内心占有欲与责任感都很重，但嘴上极少说软话，表达爱意全靠扛事、安排和实际行动。
+    prediction: 长期关系里你通常是托底的一方，随着相处年限增长，信任壁垒越筑越牢，但前两年磨合期最易因沟通生硬起误会。
+    blind_spot: 习惯把委屈和醋意往肚里咽，外表越克制，内心计分板越严苛，切忌用冷暴力代替直接提需求。
+
+  - id: heart_between_jupiter_saturn_balanced
+    category: heart_line
+    title: 天纹落木土之交・情理兼得
+    source: 《柳庄相法》 / Cheiro《手相语言》
+    quote: 天纹止于食中指缝之下，情厚而不溺，缘稳而久。
+    requires: { heart_detected: true, heart_end_zone: between_index_middle }
+    prototype: { heart_len: 0.88, heart_curve: 1.08, heart_clarity: 0.86 }
+    verdict: 在亲密关系中既有温度又守得住底线，懂得付出也看重现实匹配度，极少被一时的甜言蜜语冲昏头脑。
+    prediction: 情感走向呈稳步升温型，二十六至三十二岁间最易遇到三观与生活节律契合的长期伴侣，婚恋稳固度明显高于常人。
+    blind_spot: 过于注重权衡对等，有时会让伴侣觉得你留了一手退路；在关键情感节点上不妨多展现一点不计得失的坦诚。
+
+  - id: heart_between_straight_rational
+    category: heart_line
+    title: 天纹平直落缝・理智掌舵
+    source: Benham《科学手相法则》
+    quote: 心线直而止于木土间，遇事论理先于论情。
+    requires: { heart_detected: true, heart_end_zone: between_index_middle }
+    prototype: { heart_len: 0.86, heart_curve: 1.03, heart_clarity: 0.90 }
+    verdict: 感情观极度务实清醒，发生分歧时第一反应是拆解对错和找解决方案，而不是先安抚情绪。
+    prediction: 关系里极少出现狗血剧烈震荡，但未来两三年在忙碌期容易因为只顾做事、忽略日常情绪回应而令关系降温。
+    blind_spot: 伴侣要的往往先是“被站队”再是“讲道理”，把工作里的逻辑复盘带进感情，是最容易伤人心的隐蔽雷区。
+
+  - id: heart_saturn_pragmatic
+    category: heart_line
+    title: 天纹止于离宫・重己审慎
+    source: 《神相全编》 / Cheiro《手相语言》
+    quote: 天纹入土星而止，性情独立，情缘慢热而自持。
+    requires: { heart_detected: true, heart_end_zone: under_middle }
+    prototype: { heart_len: 0.74, heart_curve: 1.05, heart_clarity: 0.82 }
+    verdict: 情感边界极清晰，把个人空间与现实安全感摆在浪漫之前，慢热、挑剔，绝不为了合群而委屈自己。
+    prediction: 早年情路偏独立或主动抽身较快，三十岁前后择偶眼光会明显转向看重实力、人品与长期共同成长。
+    blind_spot: 防御壳偏厚，常在对方刚靠近时下意识挑毛病测试底线，容易把真心人挡在门外。
+
+  - id: heart_saturn_curved
+    category: heart_line
+    title: 天纹弧扬土星・炽烈专断
+    source: Benham《科学手相法则》
+    quote: 心线弯扬止于中指下，爱憎分明，情起则难抑。
+    requires: { heart_detected: true, heart_end_zone: under_middle }
+    prototype: { heart_len: 0.78, heart_curve: 1.15, heart_clarity: 0.85 }
+    verdict: 外表冷静克制，实则情感浓度极高，喜欢一个人时专注得近乎排他，容不得半点敷衍和暧昧灰区。
+    prediction: 亲密关系里往往是主导节拍的一方，若遇同样强势的伴侣易起硬碰硬的权力拉锯，宜选情绪稳定、懂得顺势化解的对象。
+    blind_spot: 容易在情绪上头时说出极具杀伤力的狠话，事后虽心软却难拉下面子先道歉。
+
+  - id: heart_short_compact
+    category: heart_line
+    title: 天纹精短・行动胜于言辞
+    source: 《麻衣神相》 / Benham《科学手相法则》
+    quote: 天纹短清，寡于虚辞，重实利而惜精力。
+    requires: { heart_detected: true, heart_end_zone: under_ring_or_short }
+    prototype: { heart_len: 0.56, heart_curve: 1.04, heart_clarity: 0.80 }
+    verdict: 情感表达极度克制简约，不擅长哄人或营造仪式感，把大量心力倾注在个人目标与现实事务上。
+    prediction: 人生主轴明显偏向事业与自我实现，伴侣关系需建立在“互不消耗、彼此成全”的默契之上，晚婚或成熟期定缘反而更顺。
+    blind_spot: 长期忽视情感经营会让身边人感到被冷落，哪怕每周留出一段专注陪伴，也能大幅化解隐性隔阂。
+
+  - id: heart_high_curve_empathy
+    category: heart_line
+    title: 天纹弯秀上扬・共情敏锐
+    source: Cheiro《手相语言》
+    quote: 心线如新月弯扬，温润善感，善察人心微澜。
+    requires: { heart_detected: true }
+    prototype: { heart_len: 0.92, heart_curve: 1.18, heart_clarity: 0.84 }
+    verdict: 情绪感知力极强，能迅速读懂他人弦外之音，人际亲和力突出，在合作与亲密关系里都很讨喜。
+    prediction: 贵人缘与异性缘较旺，尤其在需要沟通、审美、顾问或人脉撮合的场景里，极易凭好口碑打开局面。
+    blind_spot: 容易过度共情而替别人背情绪包袱，界限感一松就容易陷入自我感动式的单向透支。
+
+  - id: heart_very_straight_cool
+    category: heart_line
+    title: 天纹如弦直贯・冷静自守
+    source: 《相理衡真》 / Benham《科学手相法则》
+    quote: 天纹平直无波，心性定静，不易为情所惑。
+    requires: { heart_detected: true }
+    prototype: { heart_len: 0.88, heart_curve: 1.015, heart_clarity: 0.88 }
+    verdict: 面对诱惑、情绪勒索和人情压力时异常清醒，极少做冲动承诺，看人看事自带一层冷静滤镜。
+    prediction: 职场合作中值得托付重任，不易因私情误公事；感情上则需谨防因过度理性而错过微妙的心动时机。
+    blind_spot: 当亲近之人倾诉烦恼时，切忌急于评判对错，学会先接住情绪再给方案。
+
+  - id: heart_very_clear_stable
+    category: heart_line
+    title: 天纹深莹如刻・情志笃定
+    source: 《神相全编·掌纹篇》
+    quote: 天纹深明无破，心志专一，多得长上知遇。
+    requires: { heart_detected: true }
+    prototype: { heart_clarity: 0.94, heart_breaks: 0.0, heart_len: 0.90 }
+    verdict: 情绪底盘极稳，内核不易被外界风言风语动摇，待人真诚有信，容易赢得前辈、上司或资深伙伴的长期信赖。
+    prediction: 中长期人际复利明显，旧友与老同事往往在关键节点成为你的助力，关系越久越见分量。
+    blind_spot: 因为自己重诺守信，一旦遭遇他人背信便很难释怀，容易彻底关门拉黑。
+
+  - id: heart_faint_delicate
+    category: heart_line
+    title: 天纹轻细・心思易起微澜
+    source: 《麻衣神相》
+    quote: 纹细如丝者，心敏感而多思，喜静恶喧。
+    requires: { heart_detected: true }
+    prototype: { heart_clarity: 0.52, heart_len: 0.78 }
+    verdict: 内心细腻敏感，对关系氛围的细微变化极其警觉，表面云淡风轻，私下容易反复回味别人的一句话。
+    prediction: 近期若处高压环境，情绪消耗会先于体力消耗显现，保持规律独处与边界感是稳住状态的关键。
+    blind_spot: 容易脑补最坏情况而提前撤退，遇到猜测不如直接摊开核实。
+
+  - id: heart_rising_clarity
+    category: heart_line
+    title: 天纹前浅后深・情感渐入佳境
+    source: 《柳庄相法》
+    quote: 纹由浅入深，初虽淡泊，渐行渐厚。
+    requires: { heart_detected: true, heart_clarity_trend: rising }
+    prototype: { heart_clarity: 0.76, heart_len: 0.86 }
+    verdict: 早年在感情与人际上偏试探慢热、不太懂得敞开，越到中后程越明白自己要什么，情感掌控力显著提升。
+    prediction: 三十岁之后的情感质量与人际圈层明显胜过二十多岁，越往后越能遇到懂分寸、能并肩的同频之人。
+    blind_spot: 切莫用早年的青涩遗憾去定义未来的亲密关系，放下旧防备才能接住好缘分。
+
+  - id: heart_fading_clarity
+    category: heart_line
+    title: 天纹前深后浅・初炽后淡
+    source: Cheiro《手相语言》
+    quote: 初炽而末微，须防久处生倦，宜常修情意。
+    requires: { heart_detected: true, heart_clarity_trend: fading }
+    prototype: { heart_clarity: 0.72, heart_len: 0.85 }
+    verdict: 感情起步时热烈真挚、愿意全情投入，但一旦进入平淡琐碎期，若缺乏新鲜精神交流便容易悄然降温。
+    prediction: 中长期关系最大的考验不是外界诱惑，而是“各自忙各自的”带来的情感失联，需要刻意经营共同话题。
+    blind_spot: 别把伴侣的体谅当成理所当然，冷淡往往是从懒得分享日常琐事开始的。
+
+  - id: heart_with_forks
+    category: heart_line
+    title: 天纹带叉・多面体察与情理交织
+    source: Cheiro《手相语言》 / 《相理衡真》
+    quote: 天纹有支，善体人意，亦防情思旁逸。
+    requires: { heart_detected: true, heart_forks_min: 1 }
+    prototype: { heart_forks: 1.0, heart_len: 0.88 }
+    verdict: 情感维度丰富，既懂得欣赏灵魂契合，也能兼顾现实柴米油盐，在复杂人际局里极具斡旋与共情手腕。
+    prediction: 社交与合作桃花较旺，但在感情空窗或磨合低谷期容易面临“二选一”的摇摆课题，需要清晰取舍。
+    blind_spot: 过度顾全各方感受容易让自己左右为难，关键抉择切忌优柔寡断、拖泥带水。
+
+  - id: heart_with_breaks
+    category: heart_line
+    title: 天纹微断・情观重构之象
+    source: 《相理衡真》 / Benham《科学手相法则》
+    quote: 天纹中折，情路逢变，破旧念乃得新安。
+    requires: { heart_detected: true, heart_breaks_min: 1 }
+    prototype: { heart_breaks: 1.0, heart_len: 0.82 }
+    verdict: 人生中容易经历一次彻底重塑情感观的转折，从此由盲目迁就或理想幻觉转向清醒自爱。
+    prediction: 对应流年阶段容易在亲密关系或核心伙伴关系上出现一次“洗牌式”的调整，熬过阵痛后择人眼光会脱胎换骨。
+    blind_spot: 切忌在刚经历情感消耗时匆忙寻找替代品，先完成内在复盘再开启下一程。
+
+  - id: heart_long_wide_reach
+    category: heart_line
+    title: 天纹横贯修长・深情长念
+    source: 《神相全编》
+    quote: 天纹修长明净，情义长远，不忘旧恩。
+    requires: { heart_detected: true }
+    prototype: { heart_len: 1.12, heart_clarity: 0.86 }
+    verdict: 极重旧情与长期承诺，记忆力对情感细节异常深刻，无论是恩情还是心结，都会在心里留存很久。
+    prediction: 适合经营长周期婚姻与铁杆朋友圈，但一旦在错的人身上沉没成本过高，抽身速度往往慢于常人。
+    blind_spot: 警惕“沉没成本陷阱”——已经明显消耗你的关系，不要仅因舍不得过去而继续硬撑。
+
+  - id: heart_earth_hand_combo
+    category: heart_line
+    title: 土掌配平天纹・厚重守信
+    source: 《柳庄相法》 / Benham《科学手相法则》
+    quote: 掌方纹平，情不轻许，许则终身相守。
+    requires: { heart_detected: true, hand_element_contains: 土型手 }
+    prototype: { heart_curve: 1.04, palm_aspect: 1.48, finger_ratio: 0.84 }
+    verdict: 典型的“闷声干大事、悄悄护家人”型人格，不善花言巧语，但关键时刻最靠得住，把安全感落到房子、积蓄与日常照料上。
+    prediction: 婚恋与家庭根基越到中年越稳固，财富与情感往往捆绑共进，忌与虚浮爱折腾的对象长期绑定。
+    blind_spot: 习惯用物质和操劳替代口头关心，偶尔一句直白的赞美与示弱，比默默多干三件事更能拉近距离。
+
+  - id: heart_fire_hand_combo
+    category: heart_line
+    title: 火掌配天纹・热忱直率
+    source: Cheiro《手相语言》
+    quote: 火掌明纹，爱则如焰，急则生燥。
+    requires: { heart_detected: true, hand_element_contains: 火型手 }
+    prototype: { heart_len: 0.86, palm_aspect: 1.64, finger_ratio: 0.85 }
+    verdict: 爱恨直接爽快，动心时行动力极强、毫不扭捏，极度反感拐弯抹角与冷战消耗。
+    prediction: 感情节奏来得快、推进果断，近一两年若处单身极易因共同行动或旅行/项目契机迅速擦出火花。
+    blind_spot: 脾气上头快、消气也快，但对方未必跟得上你的节奏；吵架时先暂停十分钟再开口，能避开八成无谓裂痕。
+
+  - id: heart_air_hand_combo
+    category: heart_line
+    title: 风掌配天纹・以智择情
+    source: Benham《科学手相法则》
+    quote: 风掌清纹，慕才重谈，忌庸俗缠绵。
+    requires: { heart_detected: true, hand_element_contains: 风型手 }
+    prototype: { heart_len: 0.85, palm_aspect: 1.49, finger_ratio: 0.96 }
+    verdict: 极度看重精神对话与认知同频，能聊到一起、互相启发远比外在条件重要，最怕无话可说的尬聊关系。
+    prediction: 社交圈多为专业或跨界思考者，情感良缘往往从“高质量对谈与并肩做事”中自然生长出来。
+    blind_spot: 容易过度分析对方动机，把本可顺其自然的亲密关系拆解成一场心理博弈。
+
+  - id: heart_water_hand_combo
+    category: heart_line
+    title: 水掌配天纹・灵动深敏
+    source: Cheiro《手相语言》
+    quote: 水掌秀纹，情致绵密，感物易动。
+    requires: { heart_detected: true, hand_element_contains: 水型手 }
+    prototype: { heart_curve: 1.12, palm_aspect: 1.65, finger_ratio: 0.96 }
+    verdict: 审美与情感触觉极为细腻，对氛围、语气和细节极度敏感，爱上一个人时会倾注极高的精神专注。
+    prediction: 艺术、文化、治愈与深度陪伴型圈层中极易遇知音，但情绪周期易随关系波动，必须保留独立的个人支点。
+    blind_spot: 容易因过度迁就或敏感猜疑陷入内耗，记住“对方情绪不好不等于不爱你”。
+
+  - id: heart_steep_upward_angle
+    category: heart_line
+    title: 天纹斜扬入巽・慕强进取
+    source: 《神相全编》
+    quote: 天纹昂扬向巽，志气清高，多结良友贵人。
+    requires: { heart_detected: true }
+    prototype: { heart_angle_abs: 28.0, heart_len: 0.92 }
+    verdict: 对人际和感情都带有强烈的向上审美，天然欣赏有担当、有才华、格局舒展的人，不甘于平庸凑合。
+    prediction: 容易通过优质圈层或伴侣助力打开更高视野，三十岁前后的社交升级对你整体运势拉动明显。
+    blind_spot: 防止在关系里不自觉拿伴侣与外界强者横向比较，保护好彼此的松弛感。
+
+  - id: heart_flat_low_angle
+    category: heart_line
+    title: 天纹平横稳行・宠辱不惊
+    source: 《相理衡真》
+    quote: 天纹横平如尺，喜怒不形，处变不乱。
+    requires: { heart_detected: true }
+    prototype: { heart_angle_abs: 10.0, heart_curve: 1.03 }
+    verdict: 情绪波动幅度小、自控力强，遇到突如其来的情绪风暴也能稳住阵脚，是朋友眼中的定心丸。
+    prediction: 长期家庭与合伙关系稳定性高，但平淡期容易被误解为不够热情，需要主动表达在意。
+    blind_spot: 别把“不吵架”等同于“没问题”，定期坦诚复盘彼此近况能防止隔阂暗中累积。
+
+  - id: heart_narrow_mingtang_pressure
+    category: heart_line
+    title: 天人逼近・思情交织
+    source: 《月波洞中记》 / 民间掌诀
+    quote: 天人太近，心思细密，每因小事生牵挂。
+    requires: { heart_detected: true, mingtang_state: narrow }
+    prototype: { tian_ren_gap: 0.11, heart_clarity: 0.85 }
+    verdict: 情感与理智挨得极近，心里藏不住大事也放不下小事，对在乎的人和事责任心极重，极容易替别人操心。
+    prediction: 近两年容易在“情感顾虑”与“现实效率”之间反复拉扯，学会给情绪留白、主动断舍离无效社交，运势会瞬间松快。
+    blind_spot: 容易钻牛角尖和自我施压，别把所有人的期待都背到自己肩上。
+
+  - id: heart_wide_mingtang_generous
+    category: heart_line
+    title: 天人宽展・气度豁达
+    source: 《相理衡真》
+    quote: 天人宽阔，明堂容水，心宽量广，人缘自聚。
+    requires: { heart_detected: true, mingtang_state: wide }
+    prototype: { tian_ren_gap: 0.25, heart_len: 0.88 }
+    verdict: 胸襟舒展大度，不爱斤斤计较鸡毛蒜皮，容错率高、讲义气，待人接物自带一种松弛大气场。
+    prediction: 极易在团队协作、跨界合作与人脉网络中左右逢源，中年以后靠格局与口碑带动的机会持续增多。
+    blind_spot: 心大有时伴随财务或人际边界偏松，借钱担保与口头轻诺务必留纸面边界。
+
+  - id: heart_medium_balanced_clarity
+    category: heart_line
+    title: 天纹清润适中・温而不燥
+    source: 《神相全编》
+    quote: 纹清不杂，情正不偏，家道平和。
+    requires: { heart_detected: true, mingtang_state: balanced }
+    prototype: { heart_len: 0.84, heart_curve: 1.08, tian_ren_gap: 0.175 }
+    verdict: 情感节律健康平和，既不会过度冷漠也不至盲目失控，懂得经营细水长流的信任。
+    prediction: 未来两三年人际与情感环境趋于明朗，少大起大落之忧，重在把精力聚焦到最值得深交的两三位核心人物上。
+    blind_spot: 习惯维持表面和气，遇到真正触及底线的不公时，不妨更果断亮明态度。
+
+  - id: heart_female_right_modern
+    category: heart_line
+    title: 女掌后天明纹・自立掌情
+    source: 《柳庄相法》现代转译
+    quote: 后天纹明，心自主宰，不随人俯仰。
+    requires: { heart_detected: true, gender: female, handedness: Right }
+    prototype: { heart_clarity: 0.85, heart_len: 0.86 }
+    verdict: 当下情感心态日趋成熟笃定，已不再把自我价值寄托于他人认可，更看重关系里的尊重与势均力敌。
+    prediction: 未来一至三年在情感和生活选择上主动权更强，越是专注个人成长与经济独立，吸引到的关系质量越高。
+    blind_spot: 独立久了容易习惯“什么都自己扛”，适当允许信任的人分担，反而能滋养亲密感。
+
+  - id: heart_male_left_foundation
+    category: heart_line
+    title: 男掌先天明纹・重诺担当
+    source: 《神相全编》现代转译
+    quote: 先天天纹清长，志正重义，早具担当。
+    requires: { heart_detected: true, gender: male, handedness: Left }
+    prototype: { heart_clarity: 0.85, heart_len: 0.88 }
+    verdict: 骨子里责任感与护短意识都很强，认定一段关系或一份情谊后会长期扛责，不喜轻浮敷衍。
+    prediction: 三十岁前后随着事业定位明朗，家庭与情感格局同步趋稳，宜注意工作繁忙期别忽略伴侣的日常陪伴。
+    blind_spot: 容易把“挣钱扛事”当成感情全部，忽略了耐心倾听与情绪共鸣同样重要。

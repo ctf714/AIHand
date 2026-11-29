@@ -26,6 +26,7 @@ from palm_core.pipeline.types import (
     AnalysisResponse,
     HandAlignment,
     TopologyResult,
+    UserProfile,
 )
 
 LINE_COLORS_BGR = {
@@ -104,7 +105,9 @@ class PalmAnalyzer:
         record_id: str | None = None,
         image_url: str | None = None,
         roi_image_url: str | None = None,
+        user_profile: UserProfile | None = None,
     ) -> AnalysisArtifacts:
+        profile = user_profile or UserProfile()
         t_start = time.perf_counter()
         timing: dict[str, float] = {}
 
@@ -137,15 +140,27 @@ class PalmAnalyzer:
         )
         timing["classify_ms"] = round((time.perf_counter() - t0) * 1000, 1)
 
-        # Stage 4: Landmark-normalized quantitative features
+        # Stage 4: Landmark-normalized quantitative features, mounts & age timeline
         t0 = time.perf_counter()
-        extract_line_features(lines, prob_map, alignment, topology)
+        global_features = extract_line_features(
+            lines,
+            prob_map,
+            alignment,
+            topology,
+            user_profile=profile,
+            other_lines_count=len(other_lines_orig),
+        )
         hand_shape = compute_hand_shape(alignment)
         timing["features_ms"] = round((time.perf_counter() - t0) * 1000, 1)
 
-        # Stage 5: Rule engine + optional DeepSeek interpretation
+        # Stage 5: Canon Feature-Vector Retrieval + Eloquent Predictive Interpretation
         t0 = time.perf_counter()
-        interpretation = self.interpreter.interpret(lines, hand_shape)
+        interpretation = self.interpreter.interpret(
+            lines,
+            hand_shape,
+            global_features=global_features,
+            user_profile=profile,
+        )
         timing["interpret_ms"] = round((time.perf_counter() - t0) * 1000, 1)
         timing["total_ms"] = round((time.perf_counter() - t_start) * 1000, 1)
 
@@ -155,6 +170,7 @@ class PalmAnalyzer:
             created_at=datetime.now(timezone.utc).isoformat(),
             image_url=image_url,
             roi_image_url=roi_image_url,
+            user_profile=profile,
             image_meta={
                 "width": int(image_bgr.shape[1]),
                 "height": int(image_bgr.shape[0]),
@@ -163,11 +179,13 @@ class PalmAnalyzer:
                 "was_flipped": alignment.was_flipped,
                 "seg_backend": self.segmenter.backend,
                 "candidate_segments": len(topology.segments),
+                "canon_bank_size": len(self.interpreter.retriever.cards),
             },
             quality=quality,
             landmarks_original=alignment.landmarks_original.round(1).tolist(),
             landmarks_roi=alignment.landmarks_roi.round(1).tolist(),
             hand_shape=hand_shape,
+            global_features=global_features,
             classifier_backend=clf_backend,
             lines=lines,
             other_lines_original=other_lines_orig,
@@ -188,8 +206,12 @@ class PalmAnalyzer:
             classified_original_bgr=classified_orig,
         )
 
-    def analyze_file(self, image_path: Path) -> AnalysisArtifacts:
+    def analyze_file(
+        self,
+        image_path: Path,
+        user_profile: UserProfile | None = None,
+    ) -> AnalysisArtifacts:
         img = cv2.imread(str(image_path))
         if img is None:
             raise FileNotFoundError(f"Cannot read image: {image_path}")
-        return self.analyze_image(img)
+        return self.analyze_image(img, user_profile=user_profile)

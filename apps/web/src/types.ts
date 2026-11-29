@@ -1,4 +1,10 @@
 export type LineKey = 'heart_line' | 'head_line' | 'life_line' | 'fate_line'
+export type GenderType = 'unspecified' | 'male' | 'female'
+
+export interface UserProfileInput {
+  age: number | null
+  gender: GenderType
+}
 
 export interface QualityReport {
   width: number
@@ -9,6 +15,16 @@ export interface QualityReport {
   warnings: string[]
 }
 
+export interface TimelineEvent {
+  line_type: LineKey | 'other'
+  event_type: string
+  arc_t: number
+  age_mid: number
+  age_range: string
+  mount_zone: string
+  note: string
+}
+
 export interface LineFeatures {
   norm_length: number
   straight_length: number
@@ -16,12 +32,31 @@ export interface LineFeatures {
   max_arch_ratio: number
   mean_angle_deg: number
   clarity: number
+  early_clarity: number
+  mid_clarity: number
+  late_clarity: number
+  clarity_trend: string
   breaks: number
   forks: number
   start_point_norm: [number, number]
   end_point_norm: [number, number]
+  start_mount: string
+  end_mount: string
   end_zone: string
   head_life_joined_ratio: number | null
+  head_life_split_age: number | null
+}
+
+export interface PalmGlobalFeatures {
+  tian_ren_gap_ratio: number | null
+  mingtang_state: string
+  is_simian_line: boolean
+  is_chuan_palm: boolean
+  head_life_relation: string
+  total_detected_main: number
+  auxiliary_line_count: number
+  hand_role_note: string
+  timeline_events: TimelineEvent[]
 }
 
 export interface ClassifiedLineOut {
@@ -42,6 +77,32 @@ export interface HandShapeFeatures {
   handedness: string
 }
 
+export interface MatchedCanonCard {
+  canon_id: string
+  category: string
+  title: string
+  source: string
+  classical_quote: string
+  similarity: number
+  matched_reason: string
+}
+
+export interface TimelinePrediction {
+  stage_label: string
+  age_range: string
+  relation_to_now: 'past_echo' | 'current_window' | 'near_term' | 'mid_long_term' | string
+  theme: string
+  prediction: string
+  advice: string
+  anchor_basis: string
+}
+
+export interface BlindSpotItem {
+  title: string
+  issue: string
+  advice: string
+}
+
 export interface InterpretationDimension {
   key: string
   title: string
@@ -54,9 +115,14 @@ export interface InterpretationDimension {
 
 export interface InterpretationReport {
   headline: string
+  archetype_tag: string
   overall_summary: string
+  strengths: string[]
+  blind_spots: BlindSpotItem[]
+  timeline_predictions: TimelinePrediction[]
   dimensions: InterpretationDimension[]
   special_notes: string[]
+  matched_canons: MatchedCanonCard[]
   generated_by: string
   disclaimer: string
 }
@@ -66,6 +132,7 @@ export interface AnalysisResponse {
   created_at: string
   image_url: string | null
   roi_image_url: string | null
+  user_profile: UserProfileInput
   image_meta: {
     width: number
     height: number
@@ -74,11 +141,13 @@ export interface AnalysisResponse {
     was_flipped: boolean
     seg_backend: string
     candidate_segments: number
+    canon_bank_size?: number
   }
   quality: QualityReport
   landmarks_original: [number, number][]
   landmarks_roi: [number, number][]
   hand_shape: HandShapeFeatures
+  global_features: PalmGlobalFeatures
   classifier_backend: string
   lines: Record<LineKey, ClassifiedLineOut>
   other_lines_original: [number, number][][]

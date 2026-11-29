@@ -1,0 +1,287 @@
+# 生命线（地纹）与流年节奏典籍断语库 — 26 张断语卡片
+cards:
+  - id: life_deep_wide_vitality
+    category: life_line
+    title: 地纹大弧包艮・精力丰沛与拓展欲强
+    source: 《神相全编》 / Cheiro《手相语言》
+    quote: 地纹圆宏抱金星，元气充沛，志在四方，耐力过人。
+    requires: { life_detected: true, life_end_zone: deep_wide_arc }
+    prototype: { life_len: 1.32, life_curve: 1.18, life_clarity: 0.90 }
+    verdict: 生命底盘与精力续航力极佳，金星丘（大鱼际）被宽阔环抱，反映出充沛的行动热情、抗疲劳能力与对外部世界的好奇心。
+    prediction: 适合高能量输出与外向型开拓，人生中极易有跨城发展、远行求学或拓展新领域的机遇，中后程依然保持可观冲劲。
+    blind_spot: 因为底子厚、恢复快，平时最容易肆无忌惮透支作息，切忌把“年轻扛得住”当成长期熬夜的资本。
+
+  - id: life_deep_narrow_conservative
+    category: life_line
+    title: 地纹紧抱艮宫・内敛节流与深耕守稳
+    source: Cheiro《手相语言》 / Benham《科学手相法则》
+    quote: 生命弧紧贴拇指丘，性喜清静，守成有余而外耗少。
+    requires: { life_detected: true, life_end_zone: deep_narrow_arc }
+    prototype: { life_len: 1.15, life_curve: 1.09, life_clarity: 0.85 }
+    verdict: 能量风格偏精打细算与内向蓄力，不喜欢无效社交和剧烈动荡，更擅长在熟悉安稳的节奏里持续深耕。
+    prediction: 事业和生活以稳扎稳打见长，不宜强行参与高频应酬或高强度折腾型赛道，守住核心作息与专注圈层反而走得最远。
+    blind_spot: 容易因过度求安稳而对陌生环境产生本能抗拒，适度走出舒适圈能避免人生视野变窄。
+
+  - id: life_moderate_reach_balanced
+    category: life_line
+    title: 地纹稳步居中・张弛有度
+    source: 《柳庄相法》 / Cheiro《手相语言》
+    quote: 地纹清稳至中下，贵在节劳养气，不以短促论寿。
+    requires: { life_detected: true, life_end_zone: moderate_reach }
+    prototype: { life_len: 0.85, life_curve: 1.10, life_clarity: 0.82 }
+    verdict: 精力属于中等精细型（经典相学明确指出生命线长短绝非寿命长短，而是体力挥霍额度），需要讲究策略分配，不能靠蛮力硬耗。
+    prediction: 未来两三年最聪明的策略是“用脑力杠杆换体力消耗”，建立规律运动与固定睡眠节律后，整体气场与抗压度会显著上扬。
+    blind_spot: 一旦连续高压连轴转，状态下滑会比大弧型人来得更快，感到疲惫时要第一时间踩刹车。
+
+  - id: life_very_clear_resilient
+    category: life_line
+    title: 地纹如铁线深明・根基厚实
+    source: 《相理衡真》
+    quote: 地纹形如铁线、深长无杂，根基稳固，遇挫善复。
+    requires: { life_detected: true }
+    prototype: { life_clarity: 0.94, life_breaks: 0.0, life_len: 1.25 }
+    verdict: 心理与体质的复原力极强，遇到工作挫折或生活变故虽会一时承压，却极少彻底垮掉，总能一步步把局面重新拉回正轨。
+    prediction: 越是长周期的持久战越显你的优势，35–50 岁间生活底盘与家庭根基呈现稳固向上的态势。
+    blind_spot: 因为自己太能扛，容易忽视身体发出的轻度预警信号，定期体检与适度放空同样重要。
+
+  - id: life_faint_sensitive_rhythm
+    category: life_line
+    title: 地纹细浅・重养神忌透支
+    source: 《麻衣神相》
+    quote: 地纹浅细，气血偏柔，宜清养而忌过劳。
+    requires: { life_detected: true }
+    prototype: { life_clarity: 0.54, life_len: 0.95 }
+    verdict: 神经与身体对熬夜、换季、高压环境的敏感度偏高，状态好坏直接与睡眠和情绪松弛度挂钩。
+    prediction: 近期最值得投资的“改运抓手”是作息规律与体能底子——精力一提上来，决策果断度与人际气色会同步翻倍。
+    blind_spot: 切忌用咖啡硬顶疲惫，长期轻度透支会悄悄消磨你的执行热情。
+
+  - id: life_rising_clarity_strong_later
+    category: life_line
+    title: 地纹前弱后强・早岁磨砺而后劲沛然
+    source: 《神相全编》 / Cheiro《手相语言》
+    quote: 地纹初微而中后愈深，早年略辛，中晚年反见安泰充盈。
+    requires: { life_detected: true, life_clarity_trend: rising }
+    prototype: { life_clarity: 0.78, life_len: 1.15 }
+    verdict: 早年生活底子偏单薄或奔波磨砺偏多，但你越挫越勇、越懂得调养和经营生活，中后程底气反而愈发厚实。
+    prediction: 32–35 岁之后生活秩序与身心状态明显转佳，属于“倒吃甘蔗、越老越稳”的走势。
+    blind_spot: 早年阶段切莫因一时精力不足或环境受限就自我设限，熬过打底期后空间极大。
+
+  - id: life_fading_clarity_pace_down
+    category: life_line
+    title: 地纹前深后浅・早冲后宜蓄力
+    source: Cheiro《手相语言》
+    quote: 地纹初厚而末渐微，早岁劲足，中后须善藏其锋。
+    requires: { life_detected: true, life_clarity_trend: fading }
+    prototype: { life_clarity: 0.76, life_len: 1.12 }
+    verdict: 二三十岁冲劲十足、敢熬敢拼，但能量曲线提醒你不可一生都靠高强度冲刺维持产出。
+    prediction: 38–45 岁之后宜主动优化生活节奏，从拼时间转向拼复利与健康管理，把精力留给最核心的事业与亲人。
+    blind_spot: 警惕三十五岁后仍按二十岁的强度透支身体，主动降噪减负才是长久之道。
+
+  - id: life_fork_travel_expansion
+    category: life_line
+    title: 地纹带叉・远行迁徙与生活跑道拓展
+    source: Cheiro《手相语言》 / 《相理衡真》
+    quote: 地纹生支，主迁动远行，或拓第二居所与新局。
+    requires: { life_detected: true, life_forks_min: 1 }
+    prototype: { life_forks: 1.0, life_len: 1.22 }
+    verdict: 骨子里带有不安于单一地界或单一生活方式的基因，往往通过换城市、出差远行、海外交流或生活角色切换迎来新气象。
+    prediction: 对应分叉点的流年区间极易发生居所变动、跨城机遇、外派拓展或家庭结构升级，动中求进比死守原地更利运势。
+    blind_spot: 变动期伴随短暂的适应成本与思乡/漂泊感，提前做好财务预备与本地人脉衔接。
+
+  - id: life_breaks_life_reset
+    category: life_line
+    title: 地纹中断・生活重心重置之关口
+    source: Benham《科学手相法则》 / 《相理衡真》
+    quote: 地纹微折非必凶，多主境遇突变、旧习重整。
+    requires: { life_detected: true, life_breaks_min: 1 }
+    prototype: { life_breaks: 1.0, life_len: 1.05 }
+    verdict: 生命节奏并非一成不变的平缓直线，在某个阶段往往会因为外部环境变化、家庭事务或职业剧变，被迫按下一次“重启键”。
+    prediction: 对应流年区间切忌盲目加杠杆或高危透支，把重心收回到稳现金流、稳作息与稳核心关系，转折之后往往迎来更清爽的新局。
+    blind_spot: 遇到变化时别死抓旧习惯不放，顺势调整作息与生活结构即可化险为夷。
+
+  - id: life_high_curvature_warmth
+    category: life_line
+    title: 地纹弯环饱满・人情温厚与感官热忱
+    source: Cheiro《手相语言》
+    quote: 弧深抱金星，情意充沛，善享生活之美。
+    requires: { life_detected: true }
+    prototype: { life_curve: 1.24, life_len: 1.30 }
+    verdict: 对生活品质、美食、人情往来与家庭温暖怀有真挚热情，天生带有一股感染人的生命烟火气。
+    prediction: 在需要亲和力、客户维系、生活方式与社群经营的赛道上极容易聚拢人气；家庭氛围对你整体状态滋养明显。
+    blind_spot: 享受型消费与人情开支偏多，需给冲动消费设好月度上限。
+
+  - id: life_straight_self_disciplined
+    category: life_line
+    title: 地纹弧平直下・克己自律
+    source: Benham《科学手相法则》
+    quote: 地纹平直少弧，性情沉静，自律而寡欲。
+    requires: { life_detected: true }
+    prototype: { life_curve: 1.05, life_len: 1.08 }
+    verdict: 生活习性极度克制有规律，不太依赖热闹社交充电，反而能在清净独处中保持高效率产出。
+    prediction: 适合科研、技术深耕、写作、独立顾问等需要长周期沉心静气的工作，极少被声色浮华带偏方向。
+    blind_spot: 长期过于克制紧绷容易让人觉得有距离感，偶尔给自己安排彻底放松的假期。
+
+  - id: life_long_full_wrist
+    category: life_line
+    title: 地纹贯抵坎宫・晚景绵长厚重
+    source: 《神相全编》
+    quote: 地纹直达掌根坎位，根深叶茂，中晚景丰足安稳。
+    requires: { life_detected: true }
+    prototype: { life_len: 1.42, life_clarity: 0.88 }
+    verdict: 生命韧性与资产/人脉的长期沉淀力俱佳，越是经历岁月沉淀，身边的依靠与积累越扎实。
+    prediction: 属于典型的“长跑型选手”，40 岁之后的安稳度与从容感明显高于同龄多数人，重在持续稳健积蓄。
+    blind_spot: 切忌在早中年因一时焦虑去走捷径，你的真正胜局在长周期复利。
+
+  - id: life_earth_hand_stamina
+    category: life_line
+    title: 土掌配深地纹・耐力厚土之格
+    source: 《柳庄相法》
+    quote: 土掌厚地纹，任重致远，耐苦而终成。
+    requires: { life_detected: true, hand_element_contains: 土型手 }
+    prototype: { life_len: 1.28, life_clarity: 0.88, palm_aspect: 1.48 }
+    verdict: 吃苦耐劳与落地抗压能力一流，一旦定好目标就能像老黄牛般稳步啃下硬骨头，极少半途而废。
+    prediction: 未来 2–3 年只要选对有复利价值的行业，凭踏实交付就能一步步站稳脚跟，财运以正财稳增为主。
+    blind_spot: 容易埋头拉车不抬头看路，每半年务必复盘一次行业大势，防止在夕阳赛道里白费力气。
+
+  - id: life_fire_hand_surge
+    category: life_line
+    title: 火掌配宽地纹・精力爆棚与行动先锋
+    source: Cheiro《手相语言》
+    quote: 火掌宏地纹，气盛行速，宜拓新局而忌久滞。
+    requires: { life_detected: true, hand_element_contains: 火型手 }
+    prototype: { life_len: 1.25, palm_aspect: 1.63, finger_ratio: 0.84 }
+    verdict: 能量极高、坐不住冷板凳，天生需要高挑战与强正反馈的环境，闲下来反而容易焦躁。
+    prediction: 未来一两年极适合承接带开拓性质的新项目或市场任务，凭冲劲抢先卡位；注意给高强度冲刺留出回血期。
+    blind_spot: 精力旺但容易急于求成，对慢节奏伙伴少一点催促，多一点流程兜底。
+
+  - id: life_air_hand_nervous_energy
+    category: life_line
+    title: 风掌配地纹・脑力耗能重于体力
+    source: Benham《科学手相法则》
+    quote: 风掌地纹，神耗多于力耗，宜动身以舒心。
+    requires: { life_detected: true, hand_element_contains: 风型手 }
+    prototype: { life_len: 1.10, palm_aspect: 1.48, finger_ratio: 0.96 }
+    verdict: 日常疲劳九成来自过度思虑和信息过载，而非体力劳动，身体常常跟着大脑一起紧绷。
+    prediction: 未来几年保持固定有氧运动或户外徒步，会成为你提振运势和清晰决策的最直接开关。
+    blind_spot: 切忌睡前刷高刺激信息或反复复盘工作细节，守住睡眠深度就是守住好运。
+
+  - id: life_water_hand_emotional_vitality
+    category: life_line
+    title: 水掌配地纹・心境即元气
+    source: Cheiro《手相语言》
+    quote: 水掌地纹，神畅则气足，心郁则力衰。
+    requires: { life_detected: true, hand_element_contains: 水型手 }
+    prototype: { life_len: 1.15, palm_aspect: 1.64, finger_ratio: 0.96 }
+    verdict: 你的精力状态高度受情绪和环境氛围驱动——做热爱的事、待在舒心的人际圈里时能量惊人，一旦陷入委屈内耗则迅速枯竭。
+    prediction: 未来一至三年选环境、选搭档的重要性甚至大于选薪资，远离消耗型关系后状态会肉眼可见回暖。
+    blind_spot: 别为了维系表面体面而长期留在让你窒息的圈子里。
+
+  - id: life_timing_20s_foundation
+    category: timing
+    title: 流年二十余岁・地纹上段立基
+    source: 《神相全编》流年法 / Cheiro《手相语言》
+    quote: 二十至二十八岁行地纹上段，宜立身试锋、广蓄底气。
+    requires: { life_detected: true, age_min: 18, age_max: 28 }
+    prototype: { life_len: 1.15, life_clarity: 0.85 }
+    verdict: 当前行至生命线上段（20–28岁区），处于体力充沛、可塑性最强的开局筑基期。
+    prediction: 近 1–3 年生活轨迹变动偏活跃，工作、城市或核心圈层至少会迎来一次明显跃迁，重点是立住个人主业根基与储蓄习惯。
+    blind_spot: 最忌把精力分散在无意义的情绪拉扯和短期消遣上。
+
+  - id: life_timing_35_axis
+    category: timing
+    title: 流年三十五岁交点・中盘定鼎之期
+    source: Cheiro《手相语言》 / 传统流年标尺
+    quote: 拇小指斜交地纹当三十五，乃中盘承上启下之枢。
+    requires: { life_detected: true, age_min: 29, age_max: 39 }
+    prototype: { life_len: 1.20, life_clarity: 0.86 }
+    verdict: 正行至生命线中段 35 岁黄金轴心附近，家庭责任、事业深度与个人精力开始进入全面考验期。
+    prediction: 近 1–3 年是“定型立柱”的窗口——此前积累的资源与口碑开始兑现，但同时也要主动剪掉低效副线，集中兵力打赢主战场。
+    blind_spot: 中盘最怕两头硬扛却不做体能与情绪维护，建立稳固的家庭/团队分担机制至关重要。
+
+  - id: life_timing_40s_50s_steady
+    category: timing
+    title: 流年不惑至知命・地纹中下段厚积
+    source: 《相理衡真》流年通则
+    quote: 四十至五十行地纹中下，守成增厚，忌躁进贪功。
+    requires: { life_detected: true, age_min: 40, age_max: 58 }
+    prototype: { life_len: 1.20, life_clarity: 0.85 }
+    verdict: 行至生命线中下段，重在把前半程积累的信用、专业与资产转化为稳固护城河。
+    prediction: 未来几年运势核心在于“稳中求进、守财防漏”，适合做资源整合、顾问传承或稳健资产配置，远离高波动投机。
+    blind_spot: 注意心血管、睡眠与规律作息保养，身体节奏稳则诸事皆顺。
+
+  - id: life_timing_60plus_serene
+    category: timing
+    title: 流年花甲以降・坎宫安泰之象
+    source: 《神相全编》
+    quote: 晚景入坎，纹清气和，福寿安闲。
+    requires: { life_detected: true, age_min: 59, age_max: 99 }
+    prototype: { life_len: 1.18, life_clarity: 0.82 }
+    verdict: 步入生命线近坎宫腕区，心态趋向豁达平和，宜以修心养性、颐养天年与传道解惑为重。
+    prediction: 未来几年重在保持轻度社交与规律舒缓运动，放手让晚辈独立历练，反得清福。
+    blind_spot: 少替儿孙操碎心，管好自己的一日三餐与好心情便是最大福气。
+
+  - id: life_head_both_strong_pillar
+    category: life_line
+    title: 人地双深・身心协同的强执行格
+    source: 《神相全编》
+    quote: 人地俱深而莹，心手相应，谋事易成。
+    requires: { life_detected: true, head_detected: true }
+    prototype: { life_clarity: 0.90, head_clarity: 0.90, life_len: 1.22, head_len: 1.05 }
+    verdict: 脑力想得清、体力跟得上，极少出现“想法很丰满但躺平不动”的撕裂感，知行合一是你最硬核的竞争力。
+    prediction: 未来两三年只要锚定清晰目标并持续推进，产出效率会明显甩开同层竞争者。
+    blind_spot: 别因自己效率太高而对节奏慢的同伴过度苛责，学会合理分工。
+
+  - id: life_strong_heart_flat_workaholic
+    category: life_line
+    title: 地旺天平・事业挂帅型节律
+    source: Cheiro《手相语言》
+    quote: 精力充沛而心线平直，重功业而轻儿女琐情。
+    requires: { life_detected: true, heart_detected: true }
+    prototype: { life_len: 1.28, heart_curve: 1.03, life_clarity: 0.88 }
+    verdict: 你的生命能量大部分会优先投向现实成就、能力升级与目标达成，情感生活更倾向简单省心、不拖后腿。
+    prediction: 事业进阶速度往往快于情感节奏，找到能理解你事业节奏的同频伴侣会让你如虎添翼。
+    blind_spot: 忙起来容易把家当旅馆，记得给生活留出不谈业绩的温情时刻。
+
+  - id: life_wide_arc_with_chuan
+    category: life_line
+    title: 川字配大弧・远游拓荒之象
+    source: 《月波洞中记》
+    quote: 川字配宏地纹，志在远方，白手创基。
+    requires: { life_detected: true, is_chuan_palm: true }
+    prototype: { life_len: 1.25, head_life_join: 0.0 }
+    verdict: 独立自主的性格叠加充沛的生命能量，注定不甘心困守一隅，外地打拼、跨行业突破或独立创业的成功率显著偏高。
+    prediction: 未来 1–3 年若有跨城机会、新市场开拓或独立带队邀约，建议积极评估把握，走出去比守原地更有戏。
+    blind_spot: 锋芒与速度都很快，务必定期回头检视财务现金流与核心团队稳定性。
+
+  - id: life_left_hand_innate_root
+    category: life_line
+    title: 左手地纹厚・先天体质底子佳
+    source: 《柳庄相法》
+    quote: 左手地纹深宏，禀赋先天厚实，祖基有凭。
+    requires: { life_detected: true, handedness: Left }
+    prototype: { life_clarity: 0.88, life_len: 1.25 }
+    verdict: 先天赋予的精力恢复底子与抗压禀赋相当不错，早年成长环境为你打下了相对稳固的基本盘。
+    prediction: 善用这份底气去攻克长周期硬核目标，同时可拍右手对照，查看近几年后天努力是否已把格局进一步推高。
+    blind_spot: 切忌仗着底子好而忽视日常节律与后天精进。
+
+  - id: life_right_hand_acquired_drive
+    category: life_line
+    title: 右手地纹明・后天自强改运之象
+    source: 《相理衡真》
+    quote: 右手地纹清朗，后天勤修有成，当下气势正旺。
+    requires: { life_detected: true, handedness: Right }
+    prototype: { life_clarity: 0.88, life_len: 1.22 }
+    verdict: 后天行动力与当下生活掌控感处于良好通道，说明近几年你在自我管理与现实应对上越来越有章法。
+    prediction: 未来 1–3 年延续当前稳健向上的生活节律，事业与财务底盘将进一步夯实。
+    blind_spot: 顺势而行时别轻易被外界浮躁风口打乱自己的节奏。
+
+  - id: life_aux_support_resilience
+    category: life_line
+    title: 副纹护持・遇困得助之象
+    source: 《神相全编》
+    quote: 主纹旁见清细护纹，逢急常有贵人暗助。
+    requires: { life_detected: true, aux_lines_min: 1 }
+    prototype: { aux_count: 2.0, life_clarity: 0.84 }
+    verdict: 主掌纹之外伴有清晰辅助纹理，传统相法视为能量补充与贵人缘缓冲，遇棘手局面时往往能找到外援或备选方案。
+    prediction: 未来两三年在关键抉择上不必独自死扛，主动向资深同行或长辈请教，极易获得点睛指路。
+    blind_spot: 辅助纹过多时也提醒心事偏杂，学会过滤无效建议，只听有实战结果之人的意见。

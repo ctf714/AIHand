@@ -1,0 +1,309 @@
+# 智慧线（人纹）与人地起止关系典籍断语库 — 28 张断语卡片
+cards:
+  - id: head_long_join_cautious
+    category: head_line
+    title: 人地长合・早年谨守而后发
+    source: Benham《科学手相法则》 / 《柳庄相法》
+    quote: 人地相黏久而不离，早岁多怀审慎，逾壮乃显独断。
+    requires: { head_detected: true, head_life_relation: long_join }
+    prototype: { head_life_join: 0.28, head_len: 1.05, head_clarity: 0.86 }
+    verdict: 思维极度审慎周全，做重大决定前习惯反复推演最坏结果，早年深受家庭观念或传统稳妥路径影响，极少鲁莽行事。
+    prediction: 真正的自主破局点落在 26–31 岁（人地合纹脱合之期）：此前多在既有轨道蓄力打底，脱合后视野骤开、敢于独立掌舵，属于典型的后程发力型。
+    blind_spot: 最大的短板是“过度风控导致错失窗口”——事情没算到九成把握不敢出手，切忌在关键机会面前反复纠结拖延。
+
+  - id: head_moderate_join_steady
+    category: head_line
+    title: 人地适度相合・谋定而后动
+    source: Benham《科学手相法则》
+    quote: 头脑与生命初合而旋分，进退有度，慎而不怯。
+    requires: { head_detected: true, head_life_relation: moderate_join }
+    prototype: { head_life_join: 0.17, head_len: 0.98, head_clarity: 0.86 }
+    verdict: 兼顾风险意识与实操魄力，既不像冲动派那样盲目下注，也不会因过度犹豫而停滞，擅长用稳健结构拿结果。
+    prediction: 23–27 岁完成从“听从指引”到“建立个人判断体系”的跨越，三十岁前后在专业领域易凭靠谱与稳准建立核心声誉。
+    blind_spot: 习惯在熟悉框架里精耕细作，面对突发跨界变革时起步略慢半拍，宜给自己留出 15% 试错预算主动拥抱新工具。
+
+  - id: head_slight_join_agile
+    category: head_line
+    title: 人地微合即分・早慧自立
+    source: Cheiro《手相语言》 / Benham《科学手相法则》
+    quote: 人地微接即离，早年自立，心机灵动。
+    requires: { head_detected: true, head_life_relation: slight_join }
+    prototype: { head_life_join: 0.08, head_len: 0.95, head_clarity: 0.85 }
+    verdict: 独立思考能力觉醒很早，二十出头便有自己的主见与判断尺子，对权威不盲从，但又能保持基本的现实分寸感。
+    prediction: 青年期上手快、适应新环境能力强，24–28 岁易靠一次主动争取得来的项目或跳槽实现身价跃升。
+    blind_spot: 反应快有时会低估复杂事务的暗礁，签协议、定合伙或大额投入前务必多做一次冷静止损核查。
+
+  - id: head_separated_chuan_bold
+    category: head_line
+    title: 人地分离（川字起势）・敢闯自决
+    source: 《月波洞中记》 / Benham《科学手相法则》
+    quote: 人地初离，白手兴家，不恋旧巢，自开疆土。
+    requires: { head_detected: true, head_life_relation: separated }
+    prototype: { head_life_join: 0.0, head_len: 1.0, head_clarity: 0.86 }
+    verdict: 主观意识与执行魄力极强，厌恶被条条框框束缚，凡事信奉自己闯出来的路，天生适合独立负责业务、外地发展或创业破局。
+    prediction: 离乡或跳出原生圈层发展运势明显更旺，25–33 岁间极易靠胆识抢占先机；但个人锋芒太露，需学会借团队之力而非单打独斗。
+    blind_spot: 听不进逆耳忠言、容易先干了再说，遇事切忌急躁拍板或与上级/伴侣硬刚。
+
+  - id: head_wide_separated_daring
+    category: head_line
+    title: 人地阔离・锋芒毕露与冒进警讯
+    source: Benham《科学手相法则》
+    quote: 间隙过宽者，胆气豪迈，亦防轻率躁进。
+    requires: { head_detected: true, head_life_relation: wide_separated }
+    prototype: { head_life_join: 0.0, head_len: 0.96, head_slope: 25.0 }
+    verdict: 爆发力与反叛创新精神拉满，别人还在观望时你已冲进场内，危机时刻敢拍板担责，极具开拓者气质。
+    prediction: 人生起伏幅度比常人更大，抓对风口能快速拉开身位，但若无靠谱搭档帮踩刹车，30–36 岁间易有一次因冒进带来的学费。
+    blind_spot: 身边最需要一位冷静细致、敢泼冷水的副手或伙伴；重大财务决定强制延迟 48 小时再拍板。
+
+  - id: head_horizontal_rational
+    category: head_line
+    title: 人纹平直横贯・逻辑精密与务实生财
+    source: 《神相全编》 / Cheiro《手相语言》
+    quote: 人纹直而明，精于筹算，务实不虚，善聚财帛。
+    requires: { head_detected: true, head_end_zone: horizontal_rational }
+    prototype: { head_slope: 16.0, head_len: 0.95, head_curve: 1.03 }
+    verdict: 极度看重事实、数据、效率与投入产出比，对空洞情怀无感，擅长拆解复杂流程、建立可复用的规则与商业闭环。
+    prediction: 在工程、金融、管理、商业运营与实业赛道优势突出；财富路径偏“稳健复利 + 精准控本”，32–40 岁间容易凭借硬核方法论站稳核心位置。
+    blind_spot: 过于讲求效率与标准答案，容易忽视人情微妙与非理性需求，在创意破圈或柔性沟通上略显生硬。
+
+  - id: head_gentle_slope_balanced
+    category: head_line
+    title: 人纹微斜舒展・理趣相融
+    source: Cheiro《手相语言》 / 《相理衡真》
+    quote: 人纹微垂向兑乾，既有筹略，复具文心。
+    requires: { head_detected: true, head_end_zone: gentle_balanced_slope }
+    prototype: { head_slope: 31.0, head_len: 1.02, head_curve: 1.07 }
+    verdict: 兼具逻辑框架与审美直觉，既能落地执行拿结果，又懂得跳出死板套路做产品化、内容化或策略创新。
+    prediction: 最适合做“技术 + 商业”“专业 + 表达”的复合型角色；未来两三年跨界整合带来的机会价值高于纯单一工种。
+    blind_spot: 兴趣面广、想法多，最怕同时铺开太多战线导致精力摊薄，每个阶段只死磕一个主战场才能出大成。
+
+  - id: head_deep_moon_slope
+    category: head_line
+    title: 人纹深斜入月丘・直觉洞微与联想丰沛
+    source: Cheiro《手相语言》 / 《麻衣神相》
+    quote: 人纹下垂入乾宫月丘，才思灵逸，直觉过人，亦防多虑。
+    requires: { head_detected: true, head_end_zone: deep_moon_mount_slope }
+    prototype: { head_slope: 44.0, head_len: 1.12, head_curve: 1.10 }
+    verdict: 想象力、直觉洞察与共情叙事能力极强，对趋势变化、心理暗流和审美格调有着天然嗅觉，绝不满足于按部就班的枯燥日常。
+    prediction: 在策划、设计、内容、研究、咨询、新兴风口洞察等领域极易出彩；未来一至三年若敢把脑海里的独特视角落成作品或产品，极易迎来口碑破圈。
+    blind_spot: 夜间思虑停不下来、容易过度预演尚未发生的焦虑，情绪低谷时易逃避琐碎现实，需用具体日程和运动把思绪拉回地面。
+
+  - id: head_very_long_deep_thinker
+    category: head_line
+    title: 人纹修长贯掌・纵深推演之才
+    source: 《神相全编·掌纹篇》
+    quote: 中画深长莹净，智谋深远，辨贫富而启贵途。
+    requires: { head_detected: true }
+    prototype: { head_len: 1.18, head_clarity: 0.90 }
+    verdict: 思考跨度远超常人，习惯从全局和三五年后的终局倒推当下布局，学习迁移能力极强，遇复杂难题反而越容易进入心流。
+    prediction: 35 岁（中指垂线流年点）前后是将前期积累的认知全面变现的分水岭，越是复杂、高门槛的领域越能放大你的优势。
+    blind_spot: 想得太远、太细反而容易陷入“分析瘫痪”，记住完成胜过完美，先推 70 分版本上线迭代。
+
+  - id: head_short_decisive
+    category: head_line
+    title: 人纹精悍利落・直击要害
+    source: 《相理衡真》 / Benham《科学手相法则》
+    quote: 人纹短而清，行事爽利，不作迂腐之思。
+    requires: { head_detected: true }
+    prototype: { head_len: 0.60, head_clarity: 0.84, head_slope: 20.0 }
+    verdict: 极度讨厌绕弯子和过度内耗，看问题直抓核心矛盾，执行速度快、动手能力强，适合高节奏一线实战。
+    prediction: 在实操、销售、专项技术或短平快业务中变现效率高；中长期若想再上一层楼，宜配合擅长长线战略的伙伴同行。
+    blind_spot: 面对需要长期博弈和复杂利益平衡的局面时容易失去耐心，遇大决定多听一位沉稳军师的复核。
+
+  - id: head_very_clear_focused
+    category: head_line
+    title: 人纹深明如铁・心志凝定
+    source: 《神相全编》
+    quote: 人纹深彻无杂，专精一艺，终成大家。
+    requires: { head_detected: true }
+    prototype: { head_clarity: 0.94, head_breaks: 0.0, head_len: 1.04 }
+    verdict: 注意力聚焦度与抗干扰能力极强，能沉下心把一件事做深做透，记忆与复盘能力优异，专业可信度高。
+    prediction: 靠长期专业复利建立护城河是你的必胜路径，未来三年切忌频繁换赛道，深挖当前主航道回报最高。
+    blind_spot: 专注过度时容易对新观点产生固执排斥，保持定期向跨行业高手请教的习惯。
+
+  - id: head_faint_scattered
+    category: head_line
+    title: 人纹轻浅・易受外界杂念牵引
+    source: 《麻衣神相》
+    quote: 人纹浅微，心绪易散，宜定一志以敛神。
+    requires: { head_detected: true }
+    prototype: { head_clarity: 0.54, head_len: 0.82 }
+    verdict: 思维跳跃灵活、点子不少，但持续专注力容易受外界热点和情绪起伏影响，压力大时容易大脑发沉或分心。
+    prediction: 近期最核心的破局动作不是多学十项技能，而是砍掉消耗注意力的杂事、靠清单与固定节律锁死产出。
+    blind_spot: 容易被别人的成功路径带偏节奏，频繁切换方向导致每个领域都只差临门一脚。
+
+  - id: head_fork_writers_versatile
+    category: head_line
+    title: 人纹带叉（双智之象）・双轨生财与跨界表达
+    source: Cheiro《手相语言》 / 《柳庄相法》
+    quote: 智慧尾开双叉，兼通实务与文思，多有副业之财。
+    requires: { head_detected: true, head_forks_min: 1 }
+    prototype: { head_forks: 1.0, head_len: 1.08, head_slope: 34.0 }
+    verdict: 具备少见的“双频大脑”——既能算清现实账，又能做故事表达与创意构思，极擅长把专业知识翻译成大众愿意买单的价值。
+    prediction: 人生极易出现“主业稳盘 + 副业/斜杠/顾问增收”的双轨格局，30–38 岁间分叉点对应的副赛道可能反超成为重要收入来源。
+    blind_spot: 双轨并行最怕两边都做到一半体力告急，先稳住一条现金流主干再扩展第二曲线。
+
+  - id: head_breaks_pivotal_shift
+    category: head_line
+    title: 人纹中折・认知重启与赛道大转弯
+    source: Benham《科学手相法则》
+    quote: 人纹有折，思想大变，弃旧途而开新境。
+    requires: { head_detected: true, head_breaks_min: 1 }
+    prototype: { head_breaks: 1.0, head_len: 0.96 }
+    verdict: 你不是一条直线走到底的性格，人生中往往会因一次重大冲击或顿悟彻底改写价值观与职业方向。
+    prediction: 对应流年刻度容易出现跨行业转轨、重新深造或彻底告别旧合作模式的节点，前期阵痛虽强，转型后反而更契合真我。
+    blind_spot: 转型期最忌情绪化裸辞或孤注一掷，提前做好半年以上的资金与技能过渡垫。
+
+  - id: head_rising_clarity_late_bloom
+    category: head_line
+    title: 人纹前浅后深・中年智识大开
+    source: 《相理衡真》
+    quote: 人纹后段愈明，大器晚成，中年识见倍增。
+    requires: { head_detected: true, head_clarity_trend: rising }
+    prototype: { head_clarity: 0.78, head_len: 1.0 }
+    verdict: 早年对自我定位略显迷茫或开窍稍晚，但随着阅历沉淀，三十岁后思维锐度、判断准确度与表达份量会显著抬升。
+    prediction: 越往中年走越吃香，33–42 岁是你认知红利集中爆发的黄金十年，前期看似走过的弯路都会在后期串联成独特壁垒。
+    blind_spot: 二十多岁切忌拿自己跟早熟型同龄人焦虑攀比，稳住积累节奏即可反超。
+
+  - id: head_fading_clarity_burnout
+    category: head_line
+    title: 人纹前深后浅・须防中后程用脑过耗
+    source: Benham《科学手相法则》
+    quote: 人纹初深末淡，早慧勤思，中年宜节劳养神。
+    requires: { head_detected: true, head_clarity_trend: fading }
+    prototype: { head_clarity: 0.74, head_len: 0.96 }
+    verdict: 早年脑力敏锐、反应奇快，习惯靠高频思考和硬熬解决问题，但长期高强度用脑会透支专注续航。
+    prediction: 35 岁之后宜逐步从“事必躬亲的个人硬拼”转向“体系化带人、工具赋能与战略把关”，保护睡眠与大脑留白。
+    blind_spot: 别把持续焦虑误当成勤奋，高质量休整才能维持顶级判断力。
+
+  - id: head_curved_diplomatic
+    category: head_line
+    title: 人纹婉转成弧・善察机变
+    source: Cheiro《手相语言》
+    quote: 人纹微弧不僵，随机应变，巧解困局。
+    requires: { head_detected: true }
+    prototype: { head_curve: 1.14, head_slope: 35.0 }
+    verdict: 思维柔韧不死板，遇到死胡同时总能绕出第二条蹊径，极擅长在多方诉求间寻找共赢解法。
+    prediction: 在谈判、商务拓展、复杂项目协调中颇有优势，未来两年若逢环境波动，你的变通力反而能化危为机。
+    blind_spot: 变通太快有时会让合作者觉得立场不够硬，核心底线必须提前白纸黑字立清。
+
+  - id: head_earth_hand_builder
+    category: head_line
+    title: 土掌配深人纹・实干谋局
+    source: 《神相全编》 / Benham《科学手相法则》
+    quote: 方掌深人纹，言必有物，行必成器。
+    requires: { head_detected: true, hand_element_contains: 土型手 }
+    prototype: { head_len: 1.05, palm_aspect: 1.48, finger_ratio: 0.84 }
+    verdict: 实干外壳下藏着极清晰的章法，既能下场拧螺丝，又能抬头看棋局，是最受团队和客户信赖的实权型人才。
+    prediction: 财富与地位呈阶梯式稳步抬升，最适合依托实体、技术工程或硬核产品做长期复利，忌碰来历不明的短线暴富局。
+    blind_spot: 过于笃信亲眼所见的经验，对全新范式转变容易起步慢，宜保持每年精研一项前沿工具。
+
+  - id: head_earth_moon_contrast
+    category: head_line
+    title: 土掌斜月人纹・外朴内灵
+    source: Cheiro《手相语言》
+    quote: 方掌而智线垂月丘，外显朴实，内蕴奇思。
+    requires: { head_detected: true, hand_element_contains: 土型手, head_end_zone: deep_moon_mount_slope }
+    prototype: { head_slope: 42.0, palm_aspect: 1.48, finger_ratio: 0.84 }
+    verdict: 极具反差魅力的格局——旁人以为你只是稳重保守的实干派，其实内心藏着极丰富的灵感、野心与审美追求。
+    prediction: 未来两三年极适合做“把创意真正落地变现”的桥梁角色（如产品主导、独立创作商业化），比纯艺术家更能变现，比纯执行者更有想象力。
+    blind_spot: 内心常在“安稳拿稳薪”和“放手做件酷事”之间拉锯，建议用副项目验证后再决断，避免空耗。
+
+  - id: head_fire_hand_pioneer
+    category: head_line
+    title: 火掌配长人纹・敏决敢先
+    source: Cheiro《手相语言》
+    quote: 火掌明智纹，洞察速而行果，宜领先锋。
+    requires: { head_detected: true, hand_element_contains: 火型手 }
+    prototype: { head_len: 1.02, palm_aspect: 1.63, finger_ratio: 0.85 }
+    verdict: 商业嗅觉与执行速度极匹配，看准方向便立刻拉人开干，自带破冰气场，在从 0 到 1 的攻坚期最能发光。
+    prediction: 26–35 岁间极易凭一次果断跨界或冲锋项目拉开收入差距；进入成熟运维期后宜授权给稳重团队接手。
+    blind_spot: 耐心偏短，容易在收尾细节与漫长扯皮中烦躁出错。
+
+  - id: head_air_hand_strategist
+    category: head_line
+    title: 风掌配长人纹・清思智囊
+    source: Benham《科学手相法则》
+    quote: 风掌修纹，善析理法，长于谋划与言辩。
+    requires: { head_detected: true, hand_element_contains: 风型手 }
+    prototype: { head_len: 1.06, palm_aspect: 1.48, finger_ratio: 0.96 }
+    verdict: 抽象建模、信息提炼与语言说服能力一流，能在混乱表象中迅速抓出底层逻辑，天生适合研发、战略、法律、投研与教育咨询。
+    prediction: 认知与表达是你最强的杠杆，未来三年通过输出专业观点、建立个人品牌或核心专利，回报率远高于纯体力加班。
+    blind_spot: 容易沉迷在理论推演的完美里，把“想清楚了”误当成“做完了”，需强迫自己缩短从构想到落地的时间。
+
+  - id: head_water_hand_intuitive
+    category: head_line
+    title: 水掌配斜人纹・灵犀通感
+    source: Cheiro《手相语言》
+    quote: 水掌垂纹，灵心善悟，通艺文而察人心。
+    requires: { head_detected: true, hand_element_contains: 水型手 }
+    prototype: { head_slope: 38.0, palm_aspect: 1.64, finger_ratio: 0.96 }
+    verdict: 洞察人心与审美共鸣力极强，常能凭直觉先一步预感到人际与趋势的风向，极适合内容创意、心理学、品牌审美、设计或高端服务。
+    prediction: 灵感型创作与高信任度一对一服务是你最顺手的财富通道，切忌强迫自己挤进冰冷死板的纯机械岗位。
+    blind_spot: 情绪与环境氛围对效率影响极大，远离持续内耗的磁场比硬逼自己自律更有效。
+
+  - id: head_reaches_second_mars
+    category: head_line
+    title: 人纹直趋第二火星・抗压守城
+    source: Cheiro《手相语言》
+    quote: 智线直入第二火星，临危镇静，韧而不折。
+    requires: { head_detected: true, head_end_zone: horizontal_rational }
+    prototype: { head_len: 1.08, head_slope: 20.0, head_clarity: 0.90 }
+    verdict: 逆境抗压与危机处理能力出众，别人乱了阵脚时你反而越冷静，擅长在资源紧张时盘活残局。
+    prediction: 中年阶段（35–45岁）往往在复杂硬仗中被委以重任，危机时刻反而容易成就你的关键跃迁。
+    blind_spot: 习惯硬扛压力不求助，久而久之容易在心里积累疲惫感。
+
+  - id: head_35_milestone_focus
+    category: head_line
+    title: 人纹中指三十五岁关・定型转轨
+    source: 《神相全编》流年法 / Benham《科学手相法则》
+    quote: 中指直下当三十五，人纹清则志定，折则思变。
+    requires: { head_detected: true, age_min: 30, age_max: 40 }
+    prototype: { head_len: 1.0, head_clarity: 0.85 }
+    verdict: 你正行至智慧线中指垂线（35岁经典坐标）附近，这是思维方式从“拼体力与单点执行”升级为“拼判断与结构布局”的核心关口。
+    prediction: 未来 1–3 年内极易出现一次决定后十年走向的职业定位调整或核心技能重构，选对杠杆比盲目勤奋重要十倍。
+    blind_spot: 切忌再用二十多岁的惯性思路硬拼工时，必须学会做减法与借力。
+
+  - id: head_youth_20s_forge
+    category: head_line
+    title: 弱冠人纹初展・立骨塑形之期
+    source: 《柳庄相法》流年通则
+    quote: 二十余岁人纹方启，广学而敛锋，以待壮岁。
+    requires: { head_detected: true, age_min: 18, age_max: 27 }
+    prototype: { head_len: 0.96, head_clarity: 0.82 }
+    verdict: 当前正处智慧线前段发力期，可塑性极强，此刻养成的方法论、圈层与风控习惯会直接刻进未来十年的底层轨道。
+    prediction: 未来 1–3 年是试错成本最低的窗口，重点不是追求一眼望到头的安稳，而是拿下一两项能带走的硬核作品与可迁移本事。
+    blind_spot: 切忌过早为了微薄稳定把自己锁死在毫无成长的舒适区里。
+
+  - id: head_40plus_harvest
+    category: head_line
+    title: 不惑之后人纹后段・谋定收成
+    source: 《相理衡真》流年通则
+    quote: 四十以后观人纹尾段，深清则智熟财稳。
+    requires: { head_detected: true, age_min: 41, age_max: 90 }
+    prototype: { head_len: 0.98, head_clarity: 0.84 }
+    verdict: 行至智慧线中后段，浮躁之气褪尽，判断力更看重长期确定性与风险边界，已具备独当一面的经验资本。
+    prediction: 未来几年最忌盲目跟风高杠杆陌生赛道，依托既有声望、人脉与专业壁垒做延伸变现最稳最厚。
+    blind_spot: 警惕经验惯性遮蔽了年轻一代的新工具红利，保持开放心态吸收新方法。
+
+  - id: head_narrow_mingtang_overthink
+    category: head_line
+    title: 人纹紧贴天纹・密思防焦虑
+    source: 《月波洞中记》
+    quote: 天人相逼，心细如发，利精算而忌多疑。
+    requires: { head_detected: true, mingtang_state: narrow }
+    prototype: { tian_ren_gap: 0.11, head_len: 0.98 }
+    verdict: 细节捕捉力和危机嗅觉极其敏锐，工作里很少出低级纰漏，但大脑后台常年挂着太多待办与顾虑，难得真正放松。
+    prediction: 近两年若事务繁杂，最需防范的是“完美主义内耗”拖慢整体节奏，学会抓大放小、适度容错。
+    blind_spot: 别把别人无心的一句评价放大反复推演，多用结果反馈替代主观猜测。
+
+  - id: head_wide_mingtang_vision
+    category: head_line
+    title: 人纹开阔明堂・大局通透
+    source: 《相理衡真》
+    quote: 天人舒展，明堂宽朗，眼光宏阔而不拘细故。
+    requires: { head_detected: true, mingtang_state: wide }
+    prototype: { tian_ren_gap: 0.24, head_len: 1.02 }
+    verdict: 思考格局舒展、极少在细枝末节里内耗，敢于看大账、做长远规划，合作时让人觉得爽朗通透。
+    prediction: 适合牵头统筹、资源整合与对外拓展，随着阅历增加，你的视野格局会直接转化为团队凝聚力与商机。
+    blind_spot: 大账算得准但细节容易疏漏，合同条款、财务对账与项目排期务必交给细致工具或伙伴把关。

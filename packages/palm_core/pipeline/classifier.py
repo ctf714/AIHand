@@ -397,20 +397,38 @@ def classify_lines_heuristic(
             if score > best["fate_line"][0]:
                 best["fate_line"] = (score, seg)
 
-    # Deduplicate if heart & head picked same segment
+    # Deduplicate so Heart, Life, and Head do not collapse onto the same single segment
     used: set[int] = set()
+    heart_seg_id: int | None = None
     result: dict[str, dict[str, Any]] = {}
     for key in ("heart_line", "life_line", "head_line", "fate_line"):
         seg = best[key][1]
-        if seg is not None and (seg.seg_id not in used or key == "head_line"):
+        if seg is not None and seg.seg_id not in used:
             used.add(seg.seg_id)
+            if key == "heart_line":
+                heart_seg_id = seg.seg_id
             result[key] = {
                 "segment_ids": [seg.seg_id],
                 "confidence": round(min(0.85, 0.5 + seg.mean_prob * 0.4), 2),
                 "reason": "基于手掌 21 关键点解剖先验几何分类（离线兜底模式）",
             }
         else:
-            result[key] = {"segment_ids": [], "confidence": 0.0, "reason": "未检测到对应主线"}
+            # For head_line, fall back to the next-best horizontal segment distinct from heart_line
+            fallback_seg = None
+            if key == "head_line":
+                for cand in topology.segments:
+                    if cand.seg_id not in used and cand.seg_id != heart_seg_id:
+                        fallback_seg = cand
+                        break
+            if fallback_seg is not None:
+                used.add(fallback_seg.seg_id)
+                result[key] = {
+                    "segment_ids": [fallback_seg.seg_id],
+                    "confidence": round(min(0.78, 0.45 + fallback_seg.mean_prob * 0.35), 2),
+                    "reason": "基于手掌 21 关键点解剖先验几何分类（离线兜底模式）",
+                }
+            else:
+                result[key] = {"segment_ids": [], "confidence": 0.0, "reason": "未检测到对应主线"}
 
     result["other_lines"] = [s.seg_id for s in topology.segments if s.seg_id not in used]
     return result

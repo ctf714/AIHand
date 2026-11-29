@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 import anyio
-from fastapi import FastAPI, File, HTTPException, Query, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, Query, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -15,7 +15,7 @@ from fastapi.staticfiles import StaticFiles
 from app.service import AnalysisService
 from palm_core.config.settings import PROJECT_ROOT, get_settings
 from palm_core.pipeline.analyzer import HandNotDetectedError
-from palm_core.pipeline.types import AnalysisResponse
+from palm_core.pipeline.types import AnalysisResponse, GenderType, UserProfile
 
 MAX_UPLOAD_BYTES = 15 * 1024 * 1024
 ALLOWED_CONTENT_TYPES = {
@@ -67,12 +67,21 @@ def create_app(service: AnalysisService | None = None) -> FastAPI:
         return svc.health()
 
     @app.post("/api/v1/analyze", response_model=AnalysisResponse)
-    async def analyze_palm(file: UploadFile = File(...)) -> AnalysisResponse:
+    async def analyze_palm(
+        file: UploadFile = File(...),
+        age: int | None = Form(default=None),
+        gender: str = Form(default="unspecified"),
+    ) -> AnalysisResponse:
         if file.content_type and file.content_type.lower() not in ALLOWED_CONTENT_TYPES:
             raise HTTPException(
                 status_code=400,
                 detail=f"不支持的文件类型 ({file.content_type})，请上传 JPG / PNG / WebP 手掌图片。",
             )
+
+        if age is not None and not (10 <= age <= 99):
+            raise HTTPException(status_code=400, detail="年龄请输入 10 至 99 之间的整数。")
+        norm_gender: GenderType = gender if gender in ("male", "female", "unspecified") else "unspecified"  # type: ignore[assignment]
+        profile = UserProfile(age=age, gender=norm_gender)
 
         raw = await file.read()
         if not raw:
@@ -82,7 +91,7 @@ def create_app(service: AnalysisService | None = None) -> FastAPI:
 
         try:
             return await anyio.to_thread.run_sync(
-                svc.analyze_bytes, raw, file.filename or "upload.jpg"
+                svc.analyze_bytes, raw, file.filename or "upload.jpg", profile
             )
         except HandNotDetectedError as exc:
             raise HTTPException(status_code=422, detail=str(exc)) from exc

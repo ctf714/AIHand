@@ -95,22 +95,45 @@ def test_features_and_rule_interpreter_offline():
         else:
             lines[k] = ClassifiedLineOut(line_type=k, detected=False)
 
-    extract_line_features(lines, prob, alignment, topo)
+    global_feat = extract_line_features(lines, prob, alignment, topo)
     assert lines["heart_line"].features is not None
     assert lines["heart_line"].features.norm_length > 0.5
     assert lines["heart_line"].features.clarity > 0.7
+    assert lines["heart_line"].features.end_mount != ""
+    assert global_feat.tian_ren_gap_ratio is not None
+
+    from palm_core.pipeline.types import UserProfile
 
     interp = PalmistryInterpreter(enable_deepseek=False)
     shape = HandShapeFeatures(
-        palm_aspect_ratio=1.25,
-        finger_to_palm_ratio=0.72,
+        palm_aspect_ratio=1.62,
+        finger_to_palm_ratio=0.84,
         hand_element="火型手（长掌短指・行动力强）",
         handedness="Left",
     )
-    report = interp.interpret(lines, shape)
-    assert report.generated_by == "rule_engine"
+    report = interp.interpret(
+        lines,
+        shape,
+        global_features=global_feat,
+        user_profile=UserProfile(age=28, gender="male"),
+    )
+    assert report.generated_by == "canon_vector_engine"
     assert len(report.dimensions) == 4
+    assert len(report.timeline_predictions) >= 3
+    assert len(report.blind_spots) >= 2
+    assert len(report.matched_canons) >= 6
     assert any(d.key == "emotion" and len(d.evidence) >= 2 for d in report.dimensions)
+
+
+def test_canon_bank_integrity_and_size():
+    from palm_core.interpreter.retriever import CanonVectorRetriever
+
+    retriever = CanonVectorRetriever()
+    assert len(retriever.cards) >= 130
+    ids = [c.id for c in retriever.cards]
+    assert len(ids) == len(set(ids)), "Duplicate canon card IDs found!"
+    for c in retriever.cards:
+        assert c.title and c.source and c.quote and c.verdict and c.prediction and c.blind_spot
 
 
 def test_hysteresis_threshold_keeps_connected_tips_and_drops_isolated_noise():
@@ -215,5 +238,71 @@ def test_stitch_segments_rejects_parallel_hairpin_loop():
     pts, _ = stitch_segments_ordered([0, 1], {0: trunk, 1: parallel_double}, "head_line")
     # Parallel segment should be rejected (only trunk points retained, no U-turn)
     assert len(pts) == len(trunk.points)
+
+
+def test_head_life_origin_split_not_counted_as_fork_but_real_branch_is():
+    """Shared Head-Life Y-junction must NOT inflate fork count, while an extra branch MUST."""
+    alignment = _make_synthetic_alignment()
+    prob = np.zeros((512, 512), dtype=np.float32)
+
+    # Heart line
+    cv2.line(prob, (390, 240), (185, 195), 0.92, thickness=6)
+    # Head-Life shared stem + clean head branch + clean life branch
+    cv2.line(prob, (130, 235), (175, 260), 0.92, thickness=6)
+    cv2.line(prob, (175, 260), (370, 315), 0.90, thickness=6)
+    cv2.line(prob, (175, 260), (240, 420), 0.94, thickness=6)
+
+    topo = extract_topology(prob, alignment, min_spur_px=15.0)
+    raw = classify_lines_heuristic(alignment, topo)
+    seg_by_id = {s.seg_id: s for s in topo.segments}
+
+    lines: dict[str, ClassifiedLineOut] = {}
+    for k in ("heart_line", "head_line", "life_line", "fate_line"):
+        ids = raw[k]["segment_ids"]
+        if ids:
+            pts, _ = stitch_segments_ordered(ids, seg_by_id, k)
+            lines[k] = ClassifiedLineOut(
+                line_type=k,
+                detected=True,
+                confidence=0.9,
+                segment_ids=ids,
+                points_roi=pts.tolist(),
+                points_original=pts.tolist(),
+            )
+        else:
+            lines[k] = ClassifiedLineOut(line_type=k, detected=False)
+
+    extract_line_features(lines, prob, alignment, topo)
+    assert lines["head_line"].features is not None
+    assert lines["life_line"].features is not None
+    assert lines["head_line"].features.forks == 0
+    assert lines["life_line"].features.forks == 0
+
+    # Now add a genuine auxiliary writer's fork prong near the tail of the head line
+    cv2.line(prob, (320, 301), (365, 355), 0.90, thickness=6)
+    topo2 = extract_topology(prob, alignment, min_spur_px=15.0)
+    seg_by_id2 = {s.seg_id: s for s in topo2.segments}
+    # Assign the trunk head segments cleanly and leave the new downward fork prong unclassified
+    raw2 = classify_lines_heuristic(alignment, topo2)
+    lines2: dict[str, ClassifiedLineOut] = {}
+    for k in ("heart_line", "head_line", "life_line", "fate_line"):
+        ids = raw2[k]["segment_ids"]
+        if ids:
+            pts, _ = stitch_segments_ordered(ids, seg_by_id2, k)
+            lines2[k] = ClassifiedLineOut(
+                line_type=k,
+                detected=True,
+                confidence=0.9,
+                segment_ids=ids,
+                points_roi=pts.tolist(),
+                points_original=pts.tolist(),
+            )
+        else:
+            lines2[k] = ClassifiedLineOut(line_type=k, detected=False)
+
+    extract_line_features(lines2, prob, alignment, topo2)
+    assert lines2["head_line"].features is not None
+    assert lines2["head_line"].features.forks >= 1
+
 
 

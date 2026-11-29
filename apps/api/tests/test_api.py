@@ -33,6 +33,7 @@ class FakeAnalyzer:
         record_id: str | None = None,
         image_url: str | None = None,
         roi_image_url: str | None = None,
+        user_profile=None,
     ) -> AnalysisArtifacts:
         if image_bgr.mean() < 5:
             raise HandNotDetectedError("未检测到手掌")
@@ -81,6 +82,7 @@ class FakeAnalyzer:
             created_at=datetime.now(timezone.utc).isoformat(),
             image_url=image_url,
             roi_image_url=roi_image_url,
+            user_profile=user_profile or {"age": None, "gender": "unspecified"},
             image_meta={"width": 640, "height": 480, "roi_size": 512, "handedness": "Left", "was_flipped": False, "seg_backend": "fake", "candidate_segments": 3},
             quality=QualityReport(width=640, height=480, brightness=180.0, blur_score=150.0, is_acceptable=True),
             landmarks_original=lm.tolist(),
@@ -151,16 +153,27 @@ def test_api_analyze_history_and_errors(tmp_path: Path):
         assert r.status_code == 200
         assert r.json()["version"] == "2.0.0"
 
-        # Valid analyze
+        # Valid analyze with optional age & gender
         bright = np.full((480, 640, 3), 180, dtype=np.uint8)
         r = client.post(
             "/api/v1/analyze",
             files={"file": ("palm.jpg", _encode_jpg(bright), "image/jpeg")},
+            data={"age": "26", "gender": "male"},
         )
         assert r.status_code == 200
         body = r.json()
         rid = body["record_id"]
         assert body["lines"]["heart_line"]["detected"] is True
+        assert body["user_profile"]["age"] == 26
+        assert body["user_profile"]["gender"] == "male"
+
+        # Invalid age validation
+        r_bad_age = client.post(
+            "/api/v1/analyze",
+            files={"file": ("palm.jpg", _encode_jpg(bright), "image/jpeg")},
+            data={"age": "5"},
+        )
+        assert r_bad_age.status_code == 400
 
         # History list & detail
         h = client.get("/api/v1/history")

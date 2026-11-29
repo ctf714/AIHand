@@ -14,7 +14,7 @@ import numpy as np
 from app.db import HistoryStore
 from palm_core.config.settings import Settings, get_settings
 from palm_core.pipeline.analyzer import PalmAnalyzer
-from palm_core.pipeline.types import AnalysisResponse
+from palm_core.pipeline.types import AnalysisResponse, UserProfile
 
 
 class AnalysisService:
@@ -59,6 +59,7 @@ class AnalysisService:
         self,
         raw_bytes: bytes,
         filename: str = "upload.jpg",
+        user_profile: UserProfile | None = None,
     ) -> AnalysisResponse:
         arr = np.frombuffer(raw_bytes, dtype=np.uint8)
         image_bgr = cv2.imdecode(arr, cv2.IMREAD_COLOR)
@@ -90,6 +91,7 @@ class AnalysisService:
                 record_id=record_id,
                 image_url=image_url,
                 roi_image_url=roi_url,
+                user_profile=user_profile,
             )
 
         cv2.imwrite(str(self.storage_dir / orig_name), image_bgr, [cv2.IMWRITE_JPEG_QUALITY, 92])

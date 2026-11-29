@@ -1,0 +1,298 @@
+# 事业线（玉柱纹）、特殊格局（断掌/川字/明堂）与组合断语库 — 27 张断语卡片
+cards:
+  - id: fate_full_pillar_saturn
+    category: fate_line
+    title: 玉柱贯堂入离・中年立业成器
+    source: 《麻衣神相》 / 《神相全编》
+    quote: 玉柱纹从堂直去，为人胆识必聪明，中年主业显达。
+    requires: { fate_detected: true, fate_end_zone: reaches_middle_finger }
+    prototype: { fate_detected: 1.0, fate_len: 0.95, fate_clarity: 0.86 }
+    verdict: 目标感与自我驱动力极其强烈，对人生主航道有清晰执念，愿意为了长远成就忍受漫长的寂寞打磨。
+    prediction: 35 岁（穿人纹）与 50 岁（穿天纹）是事业逐级跃升的两大阶梯；35 岁后格局彻底打开，中年容易手握实权、名利兼收。
+    blind_spot: 事业心过重容易把所有自我价值都押在业绩上，工作受挫时易陷入强烈焦虑，需建立工作之外的心理缓冲带。
+
+  - id: fate_stops_near_heart_50
+    category: fate_line
+    title: 玉柱止于天纹・情重于功与五十转念
+    source: Cheiro《手相语言》 / 传统流年法
+    quote: 事业线至感情线而止，五十左右重心移于家室心境。
+    requires: { fate_detected: true, fate_end_zone: stops_near_heart }
+    prototype: { fate_detected: 1.0, fate_len: 0.72, fate_clarity: 0.82 }
+    verdict: 中年之前事业野心与责任心都很强，但情感与家庭分量在你心中始终占据极重位置，重大抉择容易为情让步。
+    prediction: 35–48 岁是事业黄金发力窗，50 岁前后（天纹交点）倾向主动放缓外部拼杀，把更多心力回归生活品质与家人陪伴。
+    blind_spot: 切忌在事业上升关键期因情感纠葛或人情面子做出违背职业理性的妥协。
+
+  - id: fate_lower_palm_early_drive
+    category: fate_line
+    title: 玉柱见于下掌・早立志而中盘待转
+    source: Cheiro《手相语言》
+    quote: 命运线显于下掌，早岁自强，中盘主变通择途。
+    requires: { fate_detected: true, fate_end_zone: lower_palm_segment }
+    prototype: { fate_detected: 1.0, fate_len: 0.50, fate_clarity: 0.78 }
+    verdict: 起步期便展现出极强的独立谋生意识，很早明白凡事靠自己，执行效率优于同龄人。
+    prediction: 30–35 岁前后可能面临一次行业换挡或角色转型——并非运势下滑，而是原有单一路线走到天花板，需要主动升级新赛道。
+    blind_spot: 提前在 30 岁前储备第二技能与行业人脉，转型时才能游刃有余。
+
+  - id: fate_from_life_self_made
+    category: fate_line
+    title: 玉柱发自地纹・白手起家格
+    source: Cheiro《手相语言》
+    quote: 命运线起于生命线者，少凭祖荫，全仗己力成家。
+    requires: { fate_detected: true }
+    prototype: { fate_detected: 1.0, fate_start_x: 0.42, fate_len: 0.75 }
+    verdict: 典型的凭硬实力一步步拼出来的白手起家格局，早年少有现成捷径可走，却因此练就极扎实的抗打能力。
+    prediction: 每一分积累都牢牢握在自己手里，32 岁之后凭真本事与硬口碑获得的资源最稳固、无人能夺。
+    blind_spot: 习惯凡事靠自己硬拼，容易不好意思开口争取资源或合作共赢，学会借势能让你省去五年弯路。
+
+  - id: fate_from_moon_public_fortune
+    category: fate_line
+    title: 玉柱起于乾月・远方与公众得财
+    source: Cheiro《手相语言》 / 《柳庄相法》
+    quote: 玉柱自乾宫月丘斜升，利远行、人缘与公众之财。
+    requires: { fate_detected: true }
+    prototype: { fate_detected: 1.0, fate_start_x: 0.62, fate_len: 0.78 }
+    verdict: 事业高度依赖人脉网络、外部趋势、客户口碑或跨地域流动性，呆在封闭环境里反而埋没才华。
+    prediction: 适合互联网、外贸、媒体内容、咨询、跨城拓展等面向大众或远方市场的领域，贵人多来自异地与非血缘圈层。
+    blind_spot: 外部机遇波动大，顺风期务必把流动收益沉淀为稳健资产，防风口退潮时现金流吃紧。
+
+  - id: fate_absent_free_path
+    category: fate_line
+    title: 无显著玉柱纹・自由多轨与弹性人生
+    source: Cheiro《手相语言》 / 现代手相通则
+    quote: 掌无定柱，非无事业，乃不被单一轨道所拘。
+    requires: { fate_detected: false }
+    prototype: { fate_detected: 0.0, head_len: 0.98, life_len: 1.15 }
+    verdict: 你不是那种甘心在单一僵化体制里按资排辈熬三十年的性格，职业兴趣更看重自由度、成就感与阶段灵活切换。
+    prediction: 人生事业呈现“阶段多轨”特征——全凭智慧线定谋略、生命线定续航，靠专业自由职业、项目制、跨界探索或自主选赛道反而更能出彩。
+    blind_spot: 缺少固定外在轨道约束，最容易在自由度过高时目标飘忽；每年给自己立一个不可妥协的年度硬成果，就能补齐定力。
+
+  - id: fate_absent_strong_head_strategist
+    category: fate_line
+    title: 无玉柱而人纹深长・以智代柱
+    source: 《神相全编》
+    quote: 虽无玉柱直冲，人纹深明亦足以智谋立身。
+    requires: { fate_detected: false, head_detected: true }
+    prototype: { fate_detected: 0.0, head_len: 1.12, head_clarity: 0.90 }
+    verdict: 你的职业高度不靠外界安排好的梯子，而完全靠脑子里的核心认知与解决复杂问题的能力硬撑出来。
+    prediction: 未来两三年与其等待平台提拔，不如主动打造一件能代表你最高水准的标杆项目，靠专业硬实力换取高议价权。
+    blind_spot: 容易清高不屑于做向上管理与对外展示，好本事也要懂得让关键决策者看见。
+
+  - id: pattern_simian_line
+    category: pattern
+    title: 通贯掌（断掌）・极致专注与刚决之格
+    source: 《神相全编》 / 《月波洞中记》
+    quote: 穿掌通贯，爱憎极明，成则大器，偏则伤情。
+    requires: { is_simian_line: true }
+    prototype: { is_simian: 1.0, head_clarity: 0.90 }
+    verdict: 理性与情感高度合流，意志坚定到近乎固执，一旦锁死一个目标便爆发出惊人的专注与执行力，非成不可。
+    prediction: 事业上极有希望在专业纵深或自主掌局领域做出远超常人的成绩；但情感关系容易走极端，要么全情投入要么彻底决裂。
+    blind_spot: 最忌把“非黑即白”的职场决断搬进亲密关系，多给自己和身边人留三成灰色缓冲空间，方能刚柔并济。
+
+  - id: pattern_chuan_palm_classic
+    category: pattern
+    title: 川字掌・独立破界与四方立业
+    source: 《月波洞中记》 / 民间掌诀
+    quote: 三纹并立成川，独立不群，白手兴家，利走四方。
+    requires: { is_chuan_palm: true }
+    prototype: { is_chuan: 1.0, head_life_join: 0.0 }
+    verdict: 极度独立、主见强、反应快，凡事不喜依附他人，面对陌生城市或全新领域反而越能激发斗志。
+    prediction: 事业上离乡发展、跳出家族老路或独立创业的上限远高于按部就班；情感中需要足够开阔、不试图控制你的成熟伴侣。
+    blind_spot: 过于强势自信时容易听不进提醒、忽略伴侣脆弱面，学会偶尔放软身段并不损害你的独立。
+
+  - id: pattern_mingtang_narrow_detail
+    category: pattern
+    title: 明堂收束（天人间距偏紧）・精算慎微
+    source: 《相理衡真》 / 民间掌诀
+    quote: 天人逼窄，心细敏锐，谨于得失，宜拓胸怀。
+    requires: { mingtang_state: narrow }
+    prototype: { tian_ren_gap: 0.11 }
+    verdict: 心思细密、风险嗅觉极强，账算得清、细节抓得死，极少在糊涂账上吃亏，但也因此容易思虑过重、紧绷难松。
+    prediction: 理财偏守财慎投，适合稳健现金流与风控型业务；未来 1–3 年若能刻意练习“放权”与“看大账”，格局会明显再上一级。
+    blind_spot: 切忌在无关紧要的小得失上耗费大心力，气度放开一寸，贵人与财路便宽一丈。
+
+  - id: pattern_mingtang_wide_wealth_vessel
+    category: pattern
+    title: 明堂宽广（天人间距舒展）・格局宏阔
+    source: 《相理衡真》 / 《柳庄相法》
+    quote: 明堂宽阔容水，胸襟坦荡，聚人聚财，富贵可期。
+    requires: { mingtang_state: wide }
+    prototype: { tian_ren_gap: 0.25 }
+    verdict: 天生格局舒展、容人度量大，不爱计较鸡毛蒜皮，在社交与团队管理中极具凝聚力与信任感。
+    prediction: 中年以后极易靠好口碑、大格局吸引核心资源与合伙机会，财路呈“借势放大”之象。
+    blind_spot: 慷慨大度固然得人心，但大额支出、人情担保与合作分工必须制度化，防止赚得多、漏得也快。
+
+  - id: pattern_mingtang_balanced_vessel
+    category: pattern
+    title: 明堂端正（天人间距适中）・收放有章
+    source: 《神相全编》
+    quote: 明堂端稳，天人有距，守财有方，进退合度。
+    requires: { mingtang_state: balanced }
+    prototype: { tian_ren_gap: 0.175 }
+    verdict: 情理边界拿捏得当，既不会小家子气斤斤计较，也不至毫无底线地盲目大方，财务与人际秩序较为健康。
+    prediction: 财富积累稳健可控，未来两三年适合“主力稳健资产 + 小比例高潜成长投入”的均衡配置。
+    blind_spot: 稳健虽少大错，但在大趋势拐点来临时也要敢于果断加注优势筹码。
+
+  - id: pattern_three_lines_crystal_clear
+    category: pattern
+    title: 三才莹净无破・清贵稳顺之相
+    source: 《神相全编·掌纹篇》
+    quote: 三纹莹净，无恶纹冲破者，心明气清，福禄稳厚。
+    requires: { heart_detected: true, head_detected: true, life_detected: true }
+    prototype: { heart_clarity: 0.90, head_clarity: 0.90, life_clarity: 0.90, total_breaks: 0.0 }
+    verdict: 三大主线俱深明干净、杂扰极少，代表内核条理清晰、目标纯粹，极少被狗血烂事和低级内耗拖垮。
+    prediction: 人生大盘稳健顺畅，重大转折多由自己主动规划而非被动裹挟，中长期积累的确定性极高。
+    blind_spot: 顺境走久了容易低估黑天鹅风险，始终保持居安思危的备选方案。
+
+  - id: pattern_m_shape_synergy
+    category: pattern
+    title: 掌呈 M 纹聚势・四线协同发力
+    source: 西洋现代手相通则 / 东方玉柱合参
+    quote: 天人地与玉柱交汇成 M，识见、韧性与时运兼备。
+    requires: { heart_detected: true, head_detected: true, life_detected: true, fate_detected: true }
+    prototype: { fate_detected: 1.0, heart_clarity: 0.85, head_clarity: 0.85, life_clarity: 0.85 }
+    verdict: 情感判断、思维谋略、精力耐力与事业主轴四维联动，极懂得把人脉、认知与执行拧成一股绳。
+    prediction: 30–45 岁间爆发力与变现效率突出，适合带团队、做综合操盘手或主导高价值项目。
+    blind_spot: 四线齐发意味着责任与野心并重，防过度追求面面俱到导致身心透支。
+
+  - id: pattern_head_heart_parallel_harmony
+    category: pattern
+    title: 天人平行并进・情智分明不缠结
+    source: 《神相全编》
+    quote: 天人相望而不相冲，公私分明，处事清明。
+    requires: { heart_detected: true, head_detected: true, is_simian_line: false }
+    prototype: { heart_curve: 1.04, head_slope: 24.0, tian_ren_gap: 0.18 }
+    verdict: 公私分明、情绪与判断互不绑架——工作归工作、感情归感情，谈判和合作中显得格外专业可靠。
+    prediction: 极少因私情误大事，在复杂职场与商业伙伴关系中天然具备高信任度，适合担任关键决策或风控岗位。
+    blind_spot: 过度公私分明有时会让亲近之人感到缺乏烟火气，回到家记得卸下理性铠甲。
+
+  - id: pattern_head_moon_heart_straight_paradox
+    category: pattern
+    title: 心直智斜・冷面热肠与深层反差
+    source: Cheiro《手相语言》组合断法
+    quote: 天纹平直而人纹入月丘，外显冷静克制，内藏丰沛想象与锋芒。
+    requires: { heart_detected: true, head_detected: true, head_end_zone: deep_moon_mount_slope }
+    prototype: { heart_curve: 1.03, head_slope: 42.0 }
+    verdict: 极富魅力的内外反差：表面上对人克制礼貌、波澜不惊，内心世界却极度宏大敏锐、想法源源不断，绝非旁人以为的平淡无奇。
+    prediction: 你的真正爆发力来自把内在独特洞见转化为具象作品或高壁垒方案；情感上真正能走进你心里的，一定是能看透你克制外表下丰富灵魂的人。
+    blind_spot: 容易觉得“懂我的人太少”而懒得解释，主动表达真实想法能为你省去大量误解。
+
+  - id: pattern_head_straight_heart_curved_warm_pragmatist
+    category: pattern
+    title: 智直心弯・外暖内精
+    source: Benham《科学手相法则》组合断法
+    quote: 智线平实而心线弯秀，待人春风，算账分明。
+    requires: { heart_detected: true, head_detected: true, head_end_zone: horizontal_rational }
+    prototype: { heart_curve: 1.15, head_slope: 18.0 }
+    verdict: 情商与实操兼备的稀缺组合——待人热情体贴、极会照顾氛围，但到了核心利益与商业决策上却头脑清冷、分毫不差。
+    prediction: 在客户经营、高客单价成交、团队管理与创业合伙中如鱼得水，人缘能直接转化成实打实的商业回报。
+    blind_spot: 切忌在利益冲突时为了顾全面子模糊规则，先小人后君子反而长久。
+
+  - id: pattern_high_aux_creases_alert
+    category: pattern
+    title: 副纹偏多・思虑繁密与信息过载
+    source: 《麻衣神相》
+    quote: 纵横细理偏多者，神思敏捷，亦主操心烦劳。
+    requires: { aux_lines_min: 3 }
+    prototype: { aux_count: 4.0 }
+    verdict: 脑筋活络、感知触角极多，对周遭人情世故和琐碎变化高度警觉，但也容易因此心里装太多事、操心劳神。
+    prediction: 未来一年做“信息减法”和“事项聚焦”比盲目扩张更重要，精简到 1–2 个核心目标后效率会倍增。
+    blind_spot: 过度敏感消耗心神，远离爱传播焦虑的圈子与无效八卦。
+
+  - id: pattern_minimal_clean_palm
+    category: pattern
+    title: 掌纹简净・大道至简之性
+    source: 《神相全编》
+    quote: 纹简而深，不缠细琐，行事直截。
+    requires: { aux_lines_max: 0, heart_detected: true, head_detected: true, life_detected: true }
+    prototype: { aux_count: 0.0, heart_clarity: 0.88, head_clarity: 0.88 }
+    verdict: 内心清朗直截，讨厌勾心斗角与复杂内耗，喜欢把复杂问题归结为清晰原则，活得干脆利落。
+    prediction: 适合规则透明、靠硬产出说话的环境，极少卷入无聊的办公室政治，长期专注力极强。
+    blind_spot: 在人心复杂的场合容易低估潜台词与弯弯绕，重大合作前多看对方过往履约记录。
+
+  - id: pattern_long_join_deep_life_late_surge
+    category: pattern
+    title: 长合厚地・蓄势待发之后程格
+    source: 《柳庄相法》 / Benham《科学手相法则》
+    quote: 人地深合配大弧，早年沉潜厚积，而立前后破茧起势。
+    requires: { head_life_relation: long_join, life_end_zone: deep_wide_arc }
+    prototype: { head_life_join: 0.28, life_len: 1.32 }
+    verdict: 你手里握着充沛的精力底牌，只是早年受限于谨慎心性或传统路径，尚未把全部能量彻底放开。
+    prediction: 一旦跨过 27–31 岁的人地脱合期，摆脱过度顾虑并找到自己笃定的主攻方向，爆发力与续航力将令昔日同行刮目相看。
+    blind_spot: 别再等“万事俱备”才动身，趁体力与势头正盛，先拿下第一个独立主控的战果。
+
+  - id: pattern_multi_forks_adaptable
+    category: pattern
+    title: 主纹多叉・机变生财与多元选择
+    source: Cheiro《手相语言》
+    quote: 主线见多支，人生多岔路与机遇，善择者成。
+    requires: { total_forks_min: 2 }
+    prototype: { head_forks: 1.0, life_forks: 1.0 }
+    verdict: 人生脚本绝非单一单调，你天生会遇到比常人更多的跨界邀约、副业契机与生活选择权。
+    prediction: 未来 2–3 年内极易在“稳妥旧路”与“高潜新枝”之间做一次关键抉择，选定后全力倾注即可打开第二增长曲线。
+    blind_spot: 忌患得患失、什么都想要，果断舍弃次优选项才是赢家心法。
+
+  - id: pattern_breaks_resilience_rebirth
+    category: pattern
+    title: 纹有微折・破而后立之运
+    source: 《相理衡真》 / Benham《科学手相法则》
+    quote: 纹折非绝，乃旧局终而新运启之兆。
+    requires: { total_breaks_min: 1 }
+    prototype: { total_breaks: 1.0 }
+    verdict: 人生经历中往往伴随阶段性的剧烈洗牌或自我推翻，每一次阵痛都在逼你丢掉不再适配的旧外壳。
+    prediction: 对应流年窗口期宜提前留好现金流与情绪冗余，把变动当成主动升级契机，转折后的平台反而更稳更高。
+    blind_spot: 切忌在变动发生时陷入怨天尤人，快速止损并复盘规律就能把学费变资产。
+
+  - id: pattern_earth_long_join_anchor
+    category: pattern
+    title: 土掌长合・稳基破局格
+    source: 《神相全编》 / Benham《科学手相法则》
+    quote: 方掌人地深合，重根基、精实务，中年发力最稳。
+    requires: { hand_element_contains: 土型手, head_life_relation: long_join }
+    prototype: { palm_aspect: 1.48, head_life_join: 0.25 }
+    verdict: 典型的“慢热重器”型人格：二十五岁前显得按部就班、略微保守，但每一步都踩得极实，毫无虚火。
+    prediction: 27–33 岁迎来脱合与能力兑现期，一旦开始独立掌控项目、技术或实体资产，财富与地位呈极扎实的单边上升趋势。
+    blind_spot: 最大的天敌是“过度谦虚与犹豫”，轮到你上台领衔时千万别往后退。
+
+  - id: pattern_wealth_steady_compound
+    category: pattern
+    title: 财帛格局・正财复利型
+    source: 《神相全编》 / 《相理衡真》
+    quote: 三纹深明而明堂端稳，财由正道积，愈久愈丰。
+    requires: { head_detected: true, life_detected: true, mingtang_state: balanced }
+    prototype: { head_clarity: 0.88, life_clarity: 0.88, tian_ren_gap: 0.175 }
+    verdict: 财富基因属于“专业壁垒 + 纪律复利”型，正财稳健、抗风险能力强，靠时间与信誉滚动出来的资产最牢靠。
+    prediction: 未来 1–3 年主业升维与稳健储蓄定投收益远胜短线博弈；35 岁后资产厚度明显拉开同龄差距。
+    blind_spot: 切忌眼红身边人的短期暴利消息而跟风高杠杆投机，偏财博弈并非你的优势区。
+
+  - id: pattern_wealth_dynamic_opportunity
+    category: pattern
+    title: 财帛格局・机变拓财型
+    source: Cheiro《手相语言》
+    quote: 智线多变或人地分离，利抓风口与跨界溢价。
+    requires: { head_detected: true }
+    prototype: { head_life_join: 0.0, head_forks: 1.0, tian_ren_gap: 0.22 }
+    verdict: 财路灵动，擅长从信息差、新兴需求与跨界合作里挖出高溢价，收入常呈“阶跃式突破”而非死板月薪。
+    prediction: 未来两年关注新业态、副业产品化或项目分红机制，容易出现一笔超出预期的阶段性收获。
+    blind_spot: 来得快的钱往往去得也快，每获一笔大进账务必第一时间锁定一部分为不可动用的长期底仓。
+
+  - id: pattern_fate_35_breakthrough
+    category: timing
+    title: 玉柱穿人纹（三十五岁枢纽）・事业跃升
+    source: 传统流年标尺 / Cheiro《手相语言》
+    quote: 玉柱交人纹当三十五，智运相合，事业定鼎。
+    requires: { fate_detected: true }
+    prototype: { fate_detected: 1.0, fate_len: 0.80 }
+    verdict: 事业线行至智慧线交汇处，意味着你的个人认知升级会直接转化为职场权力或商业规模的跃升。
+    prediction: 33–37 岁是极其关键的事业放大器——前期积累的专业信誉与关键人脉将在此时集中变现，适合独当一面或创业发力。
+    blind_spot: 跃升期切忌独断专行，同步升级识人用人的管理胸襟才能接住更大盘子。
+
+  - id: pattern_fate_50_legacy
+    category: timing
+    title: 玉柱穿天纹（五十岁枢纽）・德望俱隆
+    source: 传统流年标尺 / Cheiro《手相语言》
+    quote: 玉柱透天纹当五十，情业相济，晚成厚望。
+    requires: { fate_detected: true, fate_end_zone: reaches_middle_finger }
+    prototype: { fate_detected: 1.0, fate_len: 1.05 }
+    verdict: 事业生命力极长，绝非吃青春饭的短跑格局，越往中后程走，行业话语权与声望越重。
+    prediction: 48–53 岁前后易完成从一线操盘手向行业权威、顾问或资源掌舵者的华丽转身。
+    blind_spot: 中晚年重在保重精力与选好接班梯队，避免亲力亲为过度耗神。
